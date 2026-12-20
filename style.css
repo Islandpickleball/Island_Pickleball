@@ -1632,6 +1632,17 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   font-style: italic;
 }
 
+/* Featured photo in a page hero */
+.hero-feature {
+  margin-top: var(--space-6);
+  max-width: 560px;
+}
+
+.hero-feature img {
+  aspect-ratio: auto;
+  height: auto;
+}
+
 /* Formspree spam trap. Must be display:none (not just visually hidden)
    so phone autofill never fills it; a filled trap makes Formspree
    silently drop the submission while still reporting success. */
