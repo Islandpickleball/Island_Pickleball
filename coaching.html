@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./style.css?v=20261218n">
+  <link rel="stylesheet" href="./style.css?v=20261220a">
   <link rel="icon" href="./favicon.svg">
 </head>
 <body>
@@ -74,7 +74,7 @@
       <div class="container">
         <p class="kicker">Lessons in the San Juan Islands</p>
         <h1 class="page-hero__title">Coaching that feels like playing.</h1>
-        <p class="page-hero__lede">One-on-one or four players, never more. Every session is built around your game and scored like a match.</p>
+        <p class="page-hero__lede">Every session is built around your game and scored like a match.</p>
       </div>
     </section>
 
@@ -83,7 +83,7 @@
         <div class="intro">
           <p class="kicker">Sessions</p>
           <h2>Pick your session</h2>
-          <p class="lede">Every session is one hour. I'll confirm the time and location when you book.</p>
+          <p class="lede">Every session is one hour.</p>
         </div>
         <ul class="num-list">
           <li><strong>1-on-1 private</strong><span>Fast, focused progress on your weak spots. Adults 18+.</span></li>
@@ -93,9 +93,28 @@
         </ul>
         <div class="hero__actions" style="margin-top: var(--space-6);">
           <a class="btn btn--primary" href="./gifts.html#buy">See rates and buy</a>
-          <a class="btn btn--ghost" href="#book">Book a time</a>
         </div>
-        <p class="price-note">Rates and online purchase live in one place: buy a session for yourself or as a gift, then use the code when you book.</p>
+      </div>
+    </section>
+
+    <!-- UPGRADES: optional add-ons to any lesson or clinic -->
+    <section class="section" id="upgrades">
+      <div class="container">
+        <div class="intro">
+          <p class="kicker">Upgrades</p>
+          <h2>Make it premium</h2>
+          <p class="lede">Optional add-ons for any lesson or clinic. Pick them in the request form below.</p>
+        </div>
+        <div class="upgrade-grid">
+          <div class="card">
+            <p class="card__title">Premium private court</p>
+            <p>Your session on a private court: no waiting for a court, no crowd, no distractions.</p>
+          </div>
+          <div class="card">
+            <p class="card__title">AI video summary by PB Vision</p>
+            <p>I film your games and PB Vision's AI breaks them down: shot-by-shot stats, highlights and where you're losing points, so you can see your progress between sessions.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -118,7 +137,7 @@
       <div class="container">
         <p class="kicker">Why groups of four</p>
         <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-3);">One ball at a time</h2>
-        <p>Four players is the sweet spot: everyone is in every rally, nobody stands in line, and the games are real doubles. We work on strategy, shot selection, footwork and court awareness, but the foundation is the mental game, because that's what holds up when the score gets tight.</p>
+        <p>It's the sweet spot: everyone is in every rally, nobody stands in line, and the games are real doubles. We work on strategy, shot selection, footwork and court awareness, but the foundation is the mental game, because that's what holds up when the score gets tight.</p>
         <p class="pullquote" style="margin-top: var(--space-6);">Mindset is what holds up at 9–9.</p>
         <p style="margin-top: var(--space-6);"><a href="./about.html" style="color: var(--color-accent); font-weight: 700;">Meet your coach →</a></p>
       </div>
@@ -152,6 +171,11 @@
             </select>
           </div>
           <div class="field"><label for="c-gift">Gift certificate code (optional)</label><input id="c-gift" type="text" name="c-gift" autocomplete="off"></div>
+          <fieldset class="field">
+            <legend>Upgrades (optional)</legend>
+            <label class="check"><input type="checkbox" name="c-upgrade-private-court" value="Yes"><span>Premium private court</span></label>
+            <label class="check"><input type="checkbox" name="c-upgrade-pb-vision-video" value="Yes"><span>AI video summary by PB Vision</span></label>
+          </fieldset>
           <div class="field"><label for="c-notes">What are you working on, and when can you play?</label><textarea id="c-notes" rows="3" name="c-notes"></textarea></div>
           <button class="btn btn--primary btn--lg" type="submit">Request a Lesson</button>
           <p class="form__note">Or skip the form: call or text (360) 605-0634.</p>
@@ -181,6 +205,6 @@
     <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Give a lesson</a>
   </nav>
 
-  <script src="./app.js?v=20261218n"></script>
+  <script src="./app.js?v=20261220a"></script>
 </body>
 </html>
