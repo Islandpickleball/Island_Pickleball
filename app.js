@@ -39,8 +39,7 @@ var FORM_SUBJECTS = {
 // ------------------------------------------------------------
 // Venmo username, without the @. Used for every Venmo button and
 // QR code on the site (pay.html and the Academy confirmation step).
-// TODO: confirm the exact spelling: David_Kane-SJI or david-kane-SJI.
-var VENMO_HANDLE = 'David_Kane-SJI';
+var VENMO_HANDLE = 'David-Kane-SJI';
 
 // Lesson rates for pay.html, in dollars. Leave a rate as null and its
 // button opens Venmo without an amount (the client types it in).
