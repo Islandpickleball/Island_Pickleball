@@ -16,10 +16,10 @@
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./style.css?v=20261218n">
+  <link rel="stylesheet" href="./style.css?v=20261221a">
   <link rel="icon" href="./favicon.svg">
 </head>
-<body>
+<body class="no-action-bar">
 
   <header class="header">
     <div class="container header__inner">
@@ -41,6 +41,7 @@
           <li><a class="nav__link" href="./gifts.html">Gift Certificates</a></li>
           <li><a class="nav__link" href="./academy.html" aria-current="page">Youth Academy</a></li>
           <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="nav__link" href="./pay.html">Pay</a></li>
           <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
         </ul>
       </nav>
@@ -55,6 +56,7 @@
         <li><a class="mobile-nav__link" href="./gifts.html">Gift Certificates</a></li>
         <li><a class="mobile-nav__link" href="./academy.html" aria-current="page">Youth Academy</a></li>
         <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
+        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
       </ul>
       <p class="mobile-nav__more">More from the island</p>
       <ul class="mobile-nav__chips" role="list">
@@ -76,8 +78,8 @@
         <h1 class="page-hero__title">Level up their game</h1>
         <p class="page-hero__lede">San Juan Island's first dedicated youth pickleball program — structured instruction, athletic development, and high-energy fun for kids ages 10 and up. Dates to be announced.</p>
         <figure class="photo hero-feature">
-          <img src="./images/david-steph-anna-leigh-ppa-2026.jpg" alt="David and Youth Coach specailsit Stephanie Levasheff with world #1 pro Anna Leigh Waters at a PPA Masters" width="1200" height="1091">
-          <figcaption>David and Youth Coach specailsit Stephanie Levasheff with world #1 pro Anna Leigh Waters at a PPA Masters</figcaption>
+          <img src="./images/david-steph-anna-leigh-ppa-2026.jpg" alt="David and Youth Coach specialist Stephanie Levasheff with world #1 pro Anna Leigh Waters at a PPA Masters" width="1200" height="1091">
+          <figcaption>David and Youth Coach specialist Stephanie Levasheff with world #1 pro Anna Leigh Waters at a PPA Masters</figcaption>
         </figure>
       </div>
     </section>
@@ -104,7 +106,7 @@
                 <li><strong>Format:</strong> 4-week cohort, one 1.5-hour session per week</li>
                 <li><strong>Where:</strong> San Juan Island Fairgrounds indoor facility, Friday Harbor</li>
                 <li><strong>Class size:</strong> strictly capped at 16 players — two groups of eight for focused instruction</li>
-                <li><strong>Coach:</strong> David Kane, PPR Certified & annually background-checked</li>
+                <li><strong>Coaches:</strong> David Kane, PPR Certified &amp; annually background-checked, and Stephanie Levasheff, Youth Coach Specialist</li>
               </ul>
             </div>
           </div>
@@ -222,7 +224,7 @@
           <p class="kicker">For parents & families</p>
           <h2 style="font-size: var(--text-xl);">Their game. Our example.</h2>
           <p>We want enthusiastic parents — cheer, smile, and enjoy watching your kids play. What we don't allow is pressure from the sidelines: no shouted corrections, no criticism, no celebrating another child's mistake.</p>
-          <p>Every registering parent or guardian reads and signs our Parent & Spectator Code of Conduct before their child's registration is complete. It's how we protect the joy of the game for every kid on court.</p>
+          <p>Once dates are set, every parent or guardian reads and signs our Parent & Spectator Code of Conduct when they confirm their child's spot. It's how we protect the joy of the game for every kid on court.</p>
           <div class="pullquote">This is their game. Our responsibility is to help them love it.</div>
         </div>
         <div class="card">
@@ -253,15 +255,18 @@
           <div class="form__error" role="alert">Something went wrong sending the registration — please try again, or call or text (360) 605-0634.</div>
           <div class="form__unconfigured" role="alert">Online registration isn't connected yet — we're finishing setup. Call or text (360) 605-0634 to register directly.</div>
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
-          <div class="form__row form__row--2">
-            <div class="field">
-              <label for="parent-name">Parent / guardian name</label>
-              <input id="parent-name" name="parent-name" type="text" autocomplete="name" required>
-            </div>
-            <div class="field">
-              <label for="parent-email">Email</label>
-              <input id="parent-email" name="parent-email" type="email" autocomplete="email" required>
-            </div>
+          <div class="field">
+            <label for="parent-name">Parent / guardian name</label>
+            <input id="parent-name" name="parent-name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="parent-email">Email</label>
+            <input id="parent-email" name="parent-email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+          <div class="field">
+            <label for="parent-mobile">Mobile number <span class="field__optional">(optional)</span></label>
+            <input id="parent-mobile" name="parent-mobile" type="tel" autocomplete="tel" inputmode="tel">
+            <p class="field__hint">For a text when the 48-hour early-access window opens.</p>
           </div>
           <div class="form__row form__row--2">
             <div class="field">
@@ -270,7 +275,7 @@
             </div>
             <div class="field">
               <label for="player-age">Player age</label>
-              <input id="player-age" name="player-age" type="number" min="10" max="17" required>
+              <input id="player-age" name="player-age" type="number" inputmode="numeric" min="10" max="17" required>
             </div>
           </div>
           <div class="field">
@@ -281,28 +286,26 @@
               <option value="waitlist">Waitlist — notify me when a spot opens</option>
             </select>
           </div>
-          <div class="conduct">
-            <p class="conduct__title">Parent & Spectator Code of Conduct</p>
-            <p class="conduct__text">Every registering parent or guardian must read and agree to the code of conduct before their child's registration is complete. The summary is in the <a href="#parents">For parents</a> section above — the full policy arrives with your welcome email.</p>
-            <label class="check">
-              <input type="checkbox" name="conduct-agree" required>
-              <span>I have read and agree to the Island Pickleball Academy Parent & Spectator Code of Conduct.</span>
-            </label>
-            <div class="field">
-              <label for="conduct-signature">Typed signature (parent / guardian)</label>
-              <input id="conduct-signature" name="conduct-signature" type="text" required>
-            </div>
-            <input type="hidden" name="conduct-date" value="">
-          </div>
           <button class="btn btn--primary btn--lg" type="submit">Request a Spot</button>
-          <p class="form__note">Questions first? Call or text David at (360) 605-0634. Every player needs a signed liability waiver and media release (opt-in) on file before their first session.</p>
+          <p class="form__note">Nothing to sign today. When dates are announced, you'll get a confirmation link to sign the Parent &amp; Spectator Code of Conduct, liability waiver and media release (opt-in). Questions first? Call or text David at (360) 605-0634.</p>
         </form>
         <div class="academy-payment" id="academy-payment" data-show="false">
-          <p class="kicker">Step two: payment</p>
+          <p class="kicker">Step two: confirm &amp; pay</p>
           <h3>What happens next</h3>
-          <p>Your registration is in. Session dates aren't set yet, so there's nothing to pay today.</p>
-          <a class="btn btn--accent btn--lg payment__btn" data-show="false" href="#" rel="noopener noreferrer" target="_blank">Pay now</a>
-          <p class="payment__fallback" data-show="true">As soon as we have firm dates, we'll reach out by email to confirm your player's spot and arrange prepayment for the session.</p>
+          <p class="payment__fallback" data-show="true">Your registration is in, and there's nothing to pay today. As soon as we have firm dates, we'll email you to confirm your player's spot. That confirmation step is where you'll sign the code of conduct and waiver and pay for the session.</p>
+          <!-- Shown only when ACADEMY_PAYMENTS_OPEN is true in app.js -->
+          <div class="payment__open" data-show="false">
+            <p>Your spot is held. Pay <strong data-academy-label></strong> to confirm it.</p>
+            <a class="btn btn--lg btn--venmo" id="academy-venmo" href="#" rel="noopener">Pay with Venmo</a>
+            <details class="expand venmo-qr" data-qr-panel>
+              <summary>Scan a QR code instead</summary>
+              <div class="venmo-qr__body">
+                <div class="venmo-qr__code" data-qr-target role="img" aria-label="Venmo QR code"></div>
+                <p class="venmo-qr__caption" data-qr-caption></p>
+              </div>
+            </details>
+            <a class="btn btn--ghost btn--lg payment__btn" data-show="false" href="#" rel="noopener noreferrer" target="_blank">Pay with card or Apple Pay</a>
+          </div>
         </div>
       </div>
     </section>
@@ -318,17 +321,14 @@
         <li><a href="./gifts.html">Gift certificates</a></li>
         <li><a href="./academy.html">Youth Academy</a></li>
         <li><a href="./about.html">About</a></li>
+        <li><a href="./pay.html">Pay for a Lesson</a></li>
         <li><a href="./contact.html">Contact</a></li>
       </ul>
       <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
     </div>
   </footer>
 
-  <nav class="action-bar" aria-label="Quick actions">
-    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
-    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Give a lesson</a>
-  </nav>
-
-  <script src="./app.js?v=20261218n"></script>
+  <script src="./vendor/qrcode-generator.min.js"></script>
+  <script src="./app.js?v=20261221a"></script>
 </body>
 </html>
