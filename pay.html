@@ -11,8 +11,8 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pay for a Lesson | Island Pickleball</title>
-  <meta name="description" content="Pay for an Island Pickleball lesson, lesson pack or clinic spot with Venmo in one tap.">
+  <title>Lesson Rates &amp; Payment | Island Pickleball</title>
+  <meta name="description" content="Island Pickleball lesson rates for 1 to 4 players. Pay in one tap with Venmo, card or Apple Pay.">
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
@@ -38,7 +38,7 @@
       <nav class="nav" aria-label="Main">
         <ul class="nav__list" role="list">
           <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
-          <li><a class="nav__link" href="./gifts.html">Gift Certificates</a></li>
+          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
           <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
           <li><a class="nav__link" href="./about.html">About David</a></li>
           <li><a class="nav__link" href="./pay.html" aria-current="page">Pay</a></li>
@@ -53,7 +53,7 @@
     <div class="container mobile-nav" id="mobile-nav" data-open="false">
       <ul class="mobile-nav__list" role="list">
         <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
-        <li><a class="mobile-nav__link" href="./gifts.html">Gift Certificates</a></li>
+        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
         <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
         <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
         <li><a class="mobile-nav__link" href="./pay.html" aria-current="page">Pay for a Lesson</a></li>
@@ -74,9 +74,9 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <p class="kicker">Pay for a lesson</p>
+        <p class="kicker">Lesson rates &amp; payment</p>
         <h1 class="page-hero__title">Pay in one tap</h1>
-        <p class="page-hero__lede">Already booked with David? Tap your lesson to pay with Venmo, or by card or Apple Pay. Buying for someone else? Use a <a href="./gifts.html#buy">gift certificate</a> instead.</p>
+        <p class="page-hero__lede">Already booked with David? Tap your lesson to pay with Venmo, or by card or Apple Pay. Buying for someone else? Get a <a href="./gifts.html#buy">gift card</a> instead.</p>
       </div>
     </section>
 
@@ -86,42 +86,42 @@
         <div class="pay">
           <ul class="pay__list" role="list">
             <li class="pay-tap" data-pay-item="private">
-              <span class="pay-tap__name">Private lesson <small>1 hour, 1 player</small></span>
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>Private lesson <small>1 hour, 1 player</small></span>
               <span class="pay-tap__actions">
-                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
                 <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
               </span>
             </li>
             <li class="pay-tap" data-pay-item="semi">
-              <span class="pay-tap__name">Semi-private lesson <small>1 hour, 2 players</small></span>
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>Semi-private lesson <small>1 hour, 2 players</small></span>
               <span class="pay-tap__actions">
-                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
                 <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
               </span>
             </li>
             <li class="pay-tap" data-pay-item="trio">
-              <span class="pay-tap__name">3-player lesson <small>1 hour, 3 players</small></span>
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>3-player lesson <small>1 hour, 3 players</small></span>
               <span class="pay-tap__actions">
-                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
                 <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
               </span>
             </li>
             <li class="pay-tap" data-pay-item="group">
-              <span class="pay-tap__name">4-player group <small>1 hour, 4 players (foursome clinic)</small></span>
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>4-player group <small>1 hour, 4 players</small></span>
               <span class="pay-tap__actions">
-                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
                 <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
               </span>
             </li>
             <li class="pay-tap pay-tap--plain" data-pay-item="custom">
-              <span class="pay-tap__name">Another amount <small>Packs, extra time, anything else</small></span>
+              <span class="pay-tap__name">Another amount <small>Extra time, a balance, anything else</small></span>
               <span class="pay-tap__actions">
-                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
                 <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
               </span>
             </li>
           </ul>
-          <p class="pay__hint">Venmo buttons open the app to <strong class="nowrap" data-venmo-handle></strong> with the amount and a note filled in. Card or Apple Pay opens a secure Stripe checkout. Paying for someone else? Add their name to the note.</p>
+          <p class="pay__hint">Venmo buttons open the app to <strong class="nowrap" data-venmo-handle></strong> with the amount and a note filled in. Card or Apple Pay opens a secure Stripe checkout. In a group lesson, each player pays their own share. Paying for someone else? Add their name to the note.</p>
 
           <details class="expand venmo-qr" data-qr-panel>
             <summary>Scan a QR code instead</summary>
@@ -158,7 +158,7 @@
       <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
       <ul class="footer__inline" role="list">
         <li><a href="./coaching.html">Lessons</a></li>
-        <li><a href="./gifts.html">Gift certificates</a></li>
+        <li><a href="./gifts.html">Gift card</a></li>
         <li><a href="./academy.html">Youth Academy</a></li>
         <li><a href="./about.html">About</a></li>
         <li><a href="./pay.html">Pay for a Lesson</a></li>

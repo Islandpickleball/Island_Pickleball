@@ -41,15 +41,17 @@ var FORM_SUBJECTS = {
 // QR code on the site (pay.html and the Academy confirmation step).
 var VENMO_HANDLE = 'David-Kane-SJI';
 
-// Lesson rates for pay.html, in dollars. Leave a rate as null and its
-// button opens Venmo without an amount (the client types it in).
-// TODO: fill in to match the Stripe prices, e.g. private: 80
+// Lesson rates for pay.html, in dollars, matching the Stripe links.
+// Group rates are PER PLAYER: each player pays their own share.
+// Leave a rate as null and its button opens Venmo without an amount
+// (the client types it in).
 var LESSON_RATES = {
-  private: null,  // 1-on-1, 1 hour
-  semi: null,     // 2 players, 1 hour
-  trio: null,     // 3 players, 1 hour
-  group: null     // 4 players, 1 hour
+  private: 80,   // 1 hour, 1 player
+  semi: null,    // 1 hour, 2 players, per player — TODO: rate to come
+  trio: 35,      // 1 hour, 3 players, per player
+  group: 30      // 1 hour, 4 players, per player
 };
+var PER_PLAYER = { semi: true, trio: true, group: true };
 
 // Academy tracks. Payment is NOT collected while dates are TBA:
 // after registering, families see "nothing to pay today".
@@ -149,7 +151,7 @@ function venmoUrl(item) {
     var amount = payAmount(item);
     if (caption) {
       caption.textContent = '@' + VENMO_HANDLE + ' · ' + PAY_ITEMS[item].label +
-        (amount ? ' · $' + amount : ' · enter the amount in Venmo');
+        (amount ? ' · $' + amount + (PER_PLAYER[item] ? ' per player' : '') : ' · enter the amount in Venmo');
     }
   }
   var wideScreen = window.matchMedia('(min-width: 768px)');
@@ -167,8 +169,16 @@ function venmoUrl(item) {
       var amount = payAmount(item);
       var venmo = row.querySelector('[data-pay-venmo]');
       if (venmo) venmo.href = venmoUrl(item);
-      var price = row.querySelector('[data-pay-price]');
-      if (price) price.textContent = amount ? '$' + amount + ' ·' : '';
+
+      var rate = row.querySelector('[data-pay-rate]');
+      if (rate && amount) {
+        rate.textContent = '$' + amount;
+        if (PER_PLAYER[item]) {
+          var per = document.createElement('small');
+          per.textContent = 'per player';
+          rate.appendChild(per);
+        }
+      }
       var card = row.querySelector('[data-pay-card]');
       if (card && STRIPE_LINKS[item]) {
         card.href = STRIPE_LINKS[item];
