@@ -76,7 +76,7 @@
       <div class="container">
         <p class="kicker">Pay for a lesson</p>
         <h1 class="page-hero__title">Pay in one tap</h1>
-        <p class="page-hero__lede">Already booked with David? Tap your lesson to open Venmo with everything filled in. Buying for someone else? Use a <a href="./gifts.html#buy">gift certificate</a> instead.</p>
+        <p class="page-hero__lede">Already booked with David? Tap your lesson to pay with Venmo, or by card or Apple Pay. Buying for someone else? Use a <a href="./gifts.html#buy">gift certificate</a> instead.</p>
       </div>
     </section>
 
@@ -85,33 +85,53 @@
         <!-- Rates, Venmo handle and Stripe links are set in app.js (PAYMENT SETTINGS). -->
         <div class="pay">
           <ul class="pay__list" role="list">
-            <li><a class="pay-tap" data-pay-item="private" href="#">
-              <span class="pay-tap__name">Private lesson <small>1-on-1, 1 hour</small></span>
-              <span class="pay-tap__go"><span data-pay-price></span> Pay with Venmo</span>
-            </a></li>
-            <li><a class="pay-tap" data-pay-item="semi" href="#">
-              <span class="pay-tap__name">Semi-private lesson <small>2 players, 1 hour</small></span>
-              <span class="pay-tap__go"><span data-pay-price></span> Pay with Venmo</span>
-            </a></li>
-            <li><a class="pay-tap" data-pay-item="group" href="#">
-              <span class="pay-tap__name">4-player group <small>Foursome clinic, 1 hour</small></span>
-              <span class="pay-tap__go"><span data-pay-price></span> Pay with Venmo</span>
-            </a></li>
-            <li><a class="pay-tap pay-tap--plain" data-pay-item="custom" href="#">
+            <li class="pay-tap" data-pay-item="private">
+              <span class="pay-tap__name">Private lesson <small>1 hour, 1 player</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap" data-pay-item="semi">
+              <span class="pay-tap__name">Semi-private lesson <small>1 hour, 2 players</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap" data-pay-item="trio">
+              <span class="pay-tap__name">3-player lesson <small>1 hour, 3 players</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap" data-pay-item="group">
+              <span class="pay-tap__name">4-player group <small>1 hour, 4 players (foursome clinic)</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap pay-tap--plain" data-pay-item="custom">
               <span class="pay-tap__name">Another amount <small>Packs, extra time, anything else</small></span>
-              <span class="pay-tap__go">Pay with Venmo</span>
-            </a></li>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener"><span data-pay-price></span> Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
           </ul>
-          <p class="pay__hint">Each button opens the Venmo app to <strong class="nowrap" data-venmo-handle></strong> with the amount and a note filled in. Paying for someone else? Add their name to the note.</p>
+          <p class="pay__hint">Venmo buttons open the app to <strong class="nowrap" data-venmo-handle></strong> with the amount and a note filled in. Card or Apple Pay opens a secure Stripe checkout. Paying for someone else? Add their name to the note.</p>
 
           <details class="expand venmo-qr" data-qr-panel>
             <summary>Scan a QR code instead</summary>
             <div class="venmo-qr__body">
               <p class="venmo-qr__help">On a computer, or paying on someone else's phone? Pick the lesson, then scan with your phone's camera.</p>
               <div class="venmo-qr__chips" role="radiogroup" aria-label="QR code for">
-                <button type="button" class="chip" role="radio" data-qr-item="private" aria-checked="false">Private</button>
-                <button type="button" class="chip" role="radio" data-qr-item="semi" aria-checked="false">Semi-private</button>
-                <button type="button" class="chip" role="radio" data-qr-item="group" aria-checked="false">4-player</button>
+                <button type="button" class="chip" role="radio" data-qr-item="private" aria-checked="false">1 player</button>
+                <button type="button" class="chip" role="radio" data-qr-item="semi" aria-checked="false">2 players</button>
+                <button type="button" class="chip" role="radio" data-qr-item="trio" aria-checked="false">3 players</button>
+                <button type="button" class="chip" role="radio" data-qr-item="group" aria-checked="false">4 players</button>
                 <button type="button" class="chip" role="radio" data-qr-item="custom" aria-checked="true">Other amount</button>
               </div>
               <div class="venmo-qr__code" data-qr-target role="img" aria-label="Venmo QR code"></div>
@@ -121,7 +141,7 @@
 
           <!-- Card / Apple Pay: hidden until a Stripe link is set in app.js -->
           <div class="pay__card" id="stripe-pay" data-show="false">
-            <p class="pay__or">No Venmo?</p>
+            <p class="pay__or">Paying another amount by card?</p>
             <a class="btn btn--ghost btn--lg pay__card-btn" id="stripe-btn" href="#" target="_blank" rel="noopener">Pay with card or Apple Pay</a>
           </div>
 

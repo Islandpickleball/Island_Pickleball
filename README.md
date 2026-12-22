@@ -89,6 +89,6 @@ Prices marked `PRICES: proposed` in `coaching.html` and `gifts.html` should be c
 All payment settings live at the top of `app.js` under **PAYMENT SETTINGS**:
 
 - `VENMO_HANDLE` — the Venmo username (no @). Every Venmo button and QR code on the site uses it; QR codes are drawn in the browser, so there are no images to regenerate.
-- `LESSON_RATES` — prices for the private, semi-private and 4-player buttons on `pay.html`. `null` opens Venmo without an amount.
+- `LESSON_RATES` — prices for the 1, 2, 3 and 4-player buttons on `pay.html`. `null` opens Venmo without an amount.
 - `ACADEMY_PAYMENTS_OPEN` — keep `false` while Academy dates are TBA. Set to `true` to show the Venmo button and QR for the family's track after they register. Preview any time at `academy.html?payment-preview=pro`.
-- `STRIPE_LINKS` — paste Stripe Payment Link URLs to show a "Pay with card or Apple Pay" button. Blank links keep it hidden.
+- `STRIPE_LINKS` — Stripe Payment Link per lesson; each set link shows a "Card or Apple Pay" button on that lesson. Blank links keep it hidden.

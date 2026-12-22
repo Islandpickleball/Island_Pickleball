@@ -43,10 +43,11 @@ var VENMO_HANDLE = 'David-Kane-SJI';
 
 // Lesson rates for pay.html, in dollars. Leave a rate as null and its
 // button opens Venmo without an amount (the client types it in).
-// TODO: fill in, e.g. private: 80, semi: 100, group: 120
+// TODO: fill in to match the Stripe prices, e.g. private: 80
 var LESSON_RATES = {
   private: null,  // 1-on-1, 1 hour
   semi: null,     // 2 players, 1 hour
+  trio: null,     // 3 players, 1 hour
   group: null     // 4 players, 1 hour
 };
 
@@ -61,13 +62,15 @@ var ACADEMY_RATES = { standard: 179, pro: 269 };
 // Optional card / Apple Pay backup: Stripe Payment Links
 // (Stripe Dashboard > Payment Links > + New). Paste a URL to show a
 // "Pay with card or Apple Pay" button; leave blank to hide it.
-// "lessons" is used for every lesson on pay.html unless that lesson
-// has its own link.
+// Each lesson on pay.html gets a "Card or Apple Pay" button once its
+// link is set. "lessons" (optional) is a pay-what-you-owe link shown
+// under "Another amount".
 var STRIPE_LINKS = {
-  lessons: '',   // TODO: e.g. 'https://buy.stripe.com/xxxx' (customer chooses amount)
-  private: '',
-  semi: '',
-  group: '',
+  lessons: '',   // optional: link where the customer chooses the amount
+  private: 'https://buy.stripe.com/14A00i5TW3oG9dBeyY0RG02',  // 1 hour, 1 player
+  semi: '',      // 1 hour, 2 players — TODO: link to come
+  trio: 'https://buy.stripe.com/14A14mfuwaR8fBZduU0RG04',     // 1 hour, 3 players
+  group: 'https://buy.stripe.com/7sY5kCbeg9N43ThduU0RG06',    // 1 hour, 4 players
   standard: '',  // Academy Standard Entry, $179
   pro: ''        // Academy Pro Tier, $269
 };
@@ -75,6 +78,7 @@ var STRIPE_LINKS = {
 var PAY_ITEMS = {
   private:  { label: 'Private lesson',      note: 'Island Pickleball Private Lesson' },
   semi:     { label: 'Semi-private lesson', note: 'Island Pickleball Semi-Private Lesson' },
+  trio:     { label: '3-player lesson',     note: 'Island Pickleball 3-Player Lesson' },
   group:    { label: '4-player group',      note: 'Island Pickleball 4-Player Group Lesson' },
   custom:   { label: 'Lesson',              note: 'Island Pickleball Lesson' },
   standard: { label: 'Academy Standard Entry', note: 'Island Pickleball Academy - Standard' },
@@ -158,12 +162,18 @@ function venmoUrl(item) {
   // ============ Lesson payments (pay.html) ============
   var pay = document.querySelector('.pay');
   if (pay) {
-    pay.querySelectorAll('[data-pay-item]').forEach(function (btn) {
-      var item = btn.getAttribute('data-pay-item');
-      btn.href = venmoUrl(item);
+    pay.querySelectorAll('.pay-tap[data-pay-item]').forEach(function (row) {
+      var item = row.getAttribute('data-pay-item');
       var amount = payAmount(item);
-      var price = btn.querySelector('[data-pay-price]');
+      var venmo = row.querySelector('[data-pay-venmo]');
+      if (venmo) venmo.href = venmoUrl(item);
+      var price = row.querySelector('[data-pay-price]');
       if (price) price.textContent = amount ? '$' + amount + ' ·' : '';
+      var card = row.querySelector('[data-pay-card]');
+      if (card && STRIPE_LINKS[item]) {
+        card.href = STRIPE_LINKS[item];
+        card.setAttribute('data-show', 'true');
+      }
     });
 
     var panel = pay.querySelector('[data-qr-panel]');
