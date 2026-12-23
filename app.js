@@ -34,15 +34,71 @@ var FORM_SUBJECTS = {
   escapes:    'Website: Escapes interest'
 };
 
-// Payment links for Academy registration (shown AFTER a successful
-// registration submit, so families register first, pay second).
-// Create these in Stripe (Dashboard > Payment Links), PayPal, or use
-// your Venmo/PayPal.me profile URL. Leave blank to show the
-// "we'll email you a payment link" fallback instead.
-var PAYMENT_LINKS = {
-  standard: '',  // e.g. 'https://buy.stripe.com/xxxx' — $179 Standard Entry
-  pro: ''        // e.g. 'https://buy.stripe.com/yyyy' — $269 Academy Pro Tier
+// ------------------------------------------------------------
+// PAYMENT SETTINGS — Venmo, lesson rates and Stripe links.
+// ------------------------------------------------------------
+// Venmo username, without the @. Used for every Venmo button and
+// QR code on the site (pay.html and the Academy confirmation step).
+var VENMO_HANDLE = 'David-Kane-SJI';
+
+// Lesson rates for pay.html, in dollars, matching the Stripe links.
+// Group rates are PER PLAYER: each player pays their own share.
+// Leave a rate as null and its button opens Venmo without an amount
+// (the client types it in).
+var LESSON_RATES = {
+  private: 80,   // 1 hour, 1 player
+  semi: null,    // 1 hour, 2 players, per player — TODO: rate to come
+  trio: 35,      // 1 hour, 3 players, per player
+  group: 30      // 1 hour, 4 players, per player
 };
+var PER_PLAYER = { semi: true, trio: true, group: true };
+
+// Academy tracks. Payment is NOT collected while dates are TBA:
+// after registering, families see "nothing to pay today".
+// Set ACADEMY_PAYMENTS_OPEN to true once dates are announced and the
+// confirmation step will show the Venmo button and QR for their track.
+// Preview it any time with academy.html?payment-preview=standard (or pro).
+var ACADEMY_PAYMENTS_OPEN = false;
+var ACADEMY_RATES = { standard: 179, pro: 269 };
+
+// Optional card / Apple Pay backup: Stripe Payment Links
+// (Stripe Dashboard > Payment Links > + New). Paste a URL to show a
+// "Pay with card or Apple Pay" button; leave blank to hide it.
+// Each lesson on pay.html gets a "Card or Apple Pay" button once its
+// link is set. "lessons" (optional) is a pay-what-you-owe link shown
+// under "Another amount".
+var STRIPE_LINKS = {
+  lessons: '',   // optional: link where the customer chooses the amount
+  private: 'https://buy.stripe.com/14A00i5TW3oG9dBeyY0RG02',  // 1 hour, 1 player
+  semi: '',      // 1 hour, 2 players — TODO: link to come
+  trio: 'https://buy.stripe.com/14A14mfuwaR8fBZduU0RG04',     // 1 hour, 3 players
+  group: 'https://buy.stripe.com/7sY5kCbeg9N43ThduU0RG06',    // 1 hour, 4 players
+  standard: '',  // Academy Standard Entry, $179
+  pro: ''        // Academy Pro Tier, $269
+};
+
+var PAY_ITEMS = {
+  private:  { label: 'Private lesson',      note: 'Island Pickleball Private Lesson' },
+  semi:     { label: 'Semi-private lesson', note: 'Island Pickleball Semi-Private Lesson' },
+  trio:     { label: '3-player lesson',     note: 'Island Pickleball 3-Player Lesson' },
+  group:    { label: '4-player group',      note: 'Island Pickleball 4-Player Group Lesson' },
+  custom:   { label: 'Lesson',              note: 'Island Pickleball Lesson' },
+  standard: { label: 'Academy Standard Entry', note: 'Island Pickleball Academy - Standard' },
+  pro:      { label: 'Academy Pro Tier',    note: 'Island Pickleball Academy - Pro Tier' }
+};
+
+function payAmount(item) {
+  if (item === 'standard' || item === 'pro') return ACADEMY_RATES[item];
+  return LESSON_RATES[item] || null;
+}
+
+function venmoUrl(item) {
+  var amount = payAmount(item);
+  var q = 'txn=pay';
+  if (amount) q += '&amount=' + amount;
+  q += '&note=' + encodeURIComponent(PAY_ITEMS[item].note);
+  return 'https://venmo.com/u/' + encodeURIComponent(VENMO_HANDLE) + '?' + q;
+}
 
 
 
@@ -60,13 +116,104 @@ var PAYMENT_LINKS = {
     });
   }
 
-  // ============ Academy: track buttons pick the matching track ============
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ============ Academy: track buttons scroll to the form and pick the track ============
   document.querySelectorAll('[data-pick-tier]').forEach(function (link) {
-    link.addEventListener('click', function () {
+    link.addEventListener('click', function (e) {
       var select = document.getElementById('tier');
-      if (select) select.value = link.getAttribute('data-pick-tier');
+      var target = document.getElementById('register-form');
+      if (!select || !target) return;
+      e.preventDefault();
+      select.value = link.getAttribute('data-pick-tier');
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+      if (history.replaceState) history.replaceState(null, '', '#register-form');
+      var field = select.closest('.field');
+      if (field) {
+        field.classList.remove('field--picked');
+        void field.offsetWidth; // restart the highlight animation
+        field.classList.add('field--picked');
+      }
     });
   });
+
+  // ============ Venmo QR panels ============
+  // Draws a QR code (via vendor/qrcode-generator.min.js) for a Venmo link.
+  function drawQR(panel, item) {
+    var target = panel.querySelector('[data-qr-target]');
+    var caption = panel.querySelector('[data-qr-caption]');
+    if (!target || typeof qrcode !== 'function') return;
+    var qr = qrcode(0, 'M');
+    qr.addData(venmoUrl(item));
+    qr.make();
+    target.innerHTML = qr.createSvgTag({ cellSize: 6, margin: 2, scalable: true });
+    var amount = payAmount(item);
+    if (caption) {
+      caption.textContent = '@' + VENMO_HANDLE + ' · ' + PAY_ITEMS[item].label +
+        (amount ? ' · $' + amount + (PER_PLAYER[item] ? ' per player' : '') : ' · enter the amount in Venmo');
+    }
+  }
+  var wideScreen = window.matchMedia('(min-width: 768px)');
+  function openQrOnDesktop(panel) { if (wideScreen.matches) panel.open = true; }
+
+  document.querySelectorAll('[data-venmo-handle]').forEach(function (el) {
+    el.textContent = '@' + VENMO_HANDLE;
+  });
+
+  // ============ Lesson payments (pay.html) ============
+  var pay = document.querySelector('.pay');
+  if (pay) {
+    pay.querySelectorAll('.pay-tap[data-pay-item]').forEach(function (row) {
+      var item = row.getAttribute('data-pay-item');
+      var amount = payAmount(item);
+      var venmo = row.querySelector('[data-pay-venmo]');
+      if (venmo) venmo.href = venmoUrl(item);
+
+      var rate = row.querySelector('[data-pay-rate]');
+      if (rate && amount) {
+        rate.textContent = '$' + amount;
+        if (PER_PLAYER[item]) {
+          var per = document.createElement('small');
+          per.textContent = 'per player';
+          rate.appendChild(per);
+        }
+      }
+      var card = row.querySelector('[data-pay-card]');
+      if (card && STRIPE_LINKS[item]) {
+        card.href = STRIPE_LINKS[item];
+        card.setAttribute('data-show', 'true');
+      }
+    });
+
+    var panel = pay.querySelector('[data-qr-panel]');
+    if (panel) {
+      var chips = panel.querySelectorAll('[data-qr-item]');
+      var pick = function (item) {
+        chips.forEach(function (c) {
+          c.setAttribute('aria-checked', c.getAttribute('data-qr-item') === item ? 'true' : 'false');
+        });
+        drawQR(panel, item);
+      };
+      chips.forEach(function (c) {
+        c.addEventListener('click', function () { pick(c.getAttribute('data-qr-item')); });
+      });
+      pick('custom');
+      openQrOnDesktop(panel);
+    }
+
+    var stripeWrap = document.getElementById('stripe-pay');
+    var stripeBtn = document.getElementById('stripe-btn');
+    if (stripeWrap && stripeBtn && STRIPE_LINKS.lessons) {
+      stripeBtn.href = STRIPE_LINKS.lessons;
+      stripeWrap.setAttribute('data-show', 'true');
+    }
+  }
+
+  var previewTier = new URLSearchParams(location.search).get('payment-preview');
+  if (previewTier === 'standard' || previewTier === 'pro') {
+    revealAcademyPayment(previewTier, true);
+  }
 
   // ============ Form engine ============
   function showState(form, state) {
@@ -142,25 +289,37 @@ var PAYMENT_LINKS = {
     });
   });
 
-  // Academy payment step: shows the right payment link for the
-  // chosen tier once the registration itself has been received.
-  function revealAcademyPayment(tier) {
+  // Academy confirmation step, shown after a successful registration.
+  // While dates are TBA (ACADEMY_PAYMENTS_OPEN = false) it only says
+  // what happens next; once open it shows the Venmo link and QR code
+  // for the chosen track, plus the Stripe link if one is set.
+  function revealAcademyPayment(tier, preview) {
     var section = document.getElementById('academy-payment');
     if (!section) return;
     section.setAttribute('data-show', 'true');
-    var link = tier === 'pro' ? PAYMENT_LINKS.pro : PAYMENT_LINKS.standard;
-    var label = tier === 'pro' ? 'Academy Pro Tier — $269' : 'Standard Entry — $179';
-    var btn = section.querySelector('.payment__btn');
+    var open = (ACADEMY_PAYMENTS_OPEN || preview) && (tier === 'standard' || tier === 'pro');
     var fallback = section.querySelector('.payment__fallback');
-    if (btn && link) {
-      btn.href = link;
-      btn.textContent = 'Pay now — ' + label;
-      btn.setAttribute('data-show', 'true');
-      fallback.setAttribute('data-show', 'false');
-    } else {
-      btn.setAttribute('data-show', 'false');
-      fallback.setAttribute('data-show', 'true');
+    var payOpen = section.querySelector('.payment__open');
+    if (fallback) fallback.setAttribute('data-show', open ? 'false' : 'true');
+    if (payOpen) payOpen.setAttribute('data-show', open ? 'true' : 'false');
+    if (open) {
+      var label = PAY_ITEMS[tier].label + ' — $' + ACADEMY_RATES[tier];
+      var labelEl = section.querySelector('[data-academy-label]');
+      if (labelEl) labelEl.textContent = label;
+      var venmo = document.getElementById('academy-venmo');
+      if (venmo) {
+        venmo.href = venmoUrl(tier);
+        venmo.textContent = 'Pay $' + ACADEMY_RATES[tier] + ' with Venmo';
+      }
+      var panel = section.querySelector('[data-qr-panel]');
+      if (panel) { drawQR(panel, tier); openQrOnDesktop(panel); }
+      var card = section.querySelector('.payment__btn');
+      if (card) {
+        var link = STRIPE_LINKS[tier];
+        card.setAttribute('data-show', link ? 'true' : 'false');
+        if (link) card.href = link;
+      }
     }
-    section.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    section.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
   }
 })();
