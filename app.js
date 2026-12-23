@@ -47,7 +47,7 @@ var VENMO_HANDLE = 'David-Kane-SJI';
 // (the client types it in).
 var LESSON_RATES = {
   private: 80,   // 1 hour, 1 player
-  semi: null,    // 1 hour, 2 players, per player — TODO: rate to come
+  semi: 45,      // 1 hour, 2 players, per player
   trio: 35,      // 1 hour, 3 players, per player
   group: 30      // 1 hour, 4 players, per player
 };
@@ -70,8 +70,8 @@ var ACADEMY_RATES = { standard: 179, pro: 269 };
 var STRIPE_LINKS = {
   lessons: '',   // optional: link where the customer chooses the amount
   private: 'https://buy.stripe.com/14A00i5TW3oG9dBeyY0RG02',  // 1 hour, 1 player
-  semi: '',      // 1 hour, 2 players — TODO: link to come
-  trio: 'https://buy.stripe.com/14A14mfuwaR8fBZduU0RG04',     // 1 hour, 3 players
+  semi: 'https://buy.stripe.com/9B6cN48246AS1L93Uk0RG03',     // 1 hour, 2 players
+  trio: 'https://buy.stripe.com/14A9AS6Y08J0blJ8aA0RG07',     // 1 hour, 3 players
   group: 'https://buy.stripe.com/7sY5kCbeg9N43ThduU0RG06',    // 1 hour, 4 players
   standard: '',  // Academy Standard Entry, $179
   pro: ''        // Academy Pro Tier, $269
