@@ -170,26 +170,15 @@ h1, h2, h3 {
   color: var(--color-text);
 }
 
-.brand__mark {
-  flex: none;
+.brand__logo {
+  width: auto;
+  height: 2.25rem;
 }
 
-.brand__name {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  font-weight: 600;
-  line-height: 1.1;
-}
-
-.brand__name small {
-  display: block;
-  font-family: var(--font-body);
-  font-size: 0.5625rem;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--color-text-muted);
-  white-space: nowrap;
+@media (min-width: 64rem) {
+  .brand__logo {
+    height: 2.625rem;
+  }
 }
 
 .nav {
@@ -1046,11 +1035,10 @@ h1, h2, h3 {
   }
 }
 
-.footer__brand-name {
-  font-family: var(--font-display);
-  font-size: var(--text-lg);
-  color: var(--color-text-inverse);
-  margin-bottom: var(--space-2);
+.footer__logo {
+  width: auto;
+  height: 2.75rem;
+  margin-bottom: var(--space-3);
 }
 
 .footer h3 {
