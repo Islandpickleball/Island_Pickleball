@@ -49,9 +49,10 @@ var LESSON_RATES = {
   private: 80,   // 1 hour, 1 player
   semi: 45,      // 1 hour, 2 players, per player
   trio: 35,      // 1 hour, 3 players, per player
-  group: 30      // 1 hour, 4 players, per player
+  group: 30,     // 1 hour, 4 players, per player
+  clinic: 30     // weekly Tuesday / Thursday clinic, per player
 };
-var PER_PLAYER = { semi: true, trio: true, group: true };
+var PER_PLAYER = { semi: true, trio: true, group: true, clinic: true };
 
 // Academy tracks. Payment is NOT collected while dates are TBA:
 // after registering, families see "nothing to pay today".
@@ -73,6 +74,7 @@ var STRIPE_LINKS = {
   semi: 'https://buy.stripe.com/9B6cN48246AS1L93Uk0RG03',     // 1 hour, 2 players
   trio: 'https://buy.stripe.com/14A9AS6Y08J0blJ8aA0RG07',     // 1 hour, 3 players
   group: 'https://buy.stripe.com/7sY5kCbeg9N43ThduU0RG06',    // 1 hour, 4 players
+  clinic: '',    // Weekly clinic, $30 per player (link still to come)
   standard: '',  // Academy Standard Entry, $179
   pro: ''        // Academy Pro Tier, $269
 };
@@ -80,8 +82,9 @@ var STRIPE_LINKS = {
 var PAY_ITEMS = {
   private:  { label: 'Private lesson',      note: 'Island Pickleball Private Lesson' },
   semi:     { label: 'Semi-private lesson', note: 'Island Pickleball Semi-Private Lesson' },
-  trio:     { label: '3-player lesson',     note: 'Island Pickleball 3-Player Lesson' },
-  group:    { label: '4-player group',      note: 'Island Pickleball 4-Player Group Lesson' },
+  trio:     { label: '3-and-Me lesson',     note: 'Island Pickleball 3-and-Me Lesson' },
+  group:    { label: 'Private Foursome',    note: 'Island Pickleball Private Foursome' },
+  clinic:   { label: 'Weekly clinic',       note: 'Island Pickleball Weekly Clinic' },
   custom:   { label: 'Lesson',              note: 'Island Pickleball Lesson' },
   standard: { label: 'Academy Standard Entry', note: 'Island Pickleball Academy - Standard' },
   pro:      { label: 'Academy Pro Tier',    note: 'Island Pickleball Academy - Pro Tier' }
@@ -137,6 +140,15 @@ function venmoUrl(item) {
       }
     });
   });
+
+  // ============ Links that preselect a form option ============
+  // e.g. coaching.html?pick=clinic#book selects <option data-pick="clinic">.
+  var picked = new URLSearchParams(location.search).get('pick');
+  if (picked) {
+    document.querySelectorAll('option[data-pick]').forEach(function (option) {
+      if (option.getAttribute('data-pick') === picked) option.selected = true;
+    });
+  }
 
   // ============ Venmo QR panels ============
   // Draws a QR code (via vendor/qrcode-generator.min.js) for a Venmo link.

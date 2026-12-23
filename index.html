@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./style.css?v=20261223a">
+  <link rel="stylesheet" href="./style.css?v=20261223b">
   <link rel="icon" href="./favicon.svg">
 </head>
 <body>
@@ -78,7 +78,10 @@
         <div>
           <p class="kicker">Private coaching · San Juan Islands</p>
           <h1 class="hero__title">Get better, faster,<br><em>and have more fun doing it.</em></h1>
-          <p class="hero__lede">Lessons with PPR Certified Coach David Kane. Four players max. Every drill turned into a game.</p>
+          <p class="hero__lede">Game-based coaching with PPR Certified Coach David Kane. Build cleaner mechanics, smarter strategy, and real match confidence—at every level.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="./coaching.html#book">Book a lesson</a>
+          </div>
         </div>
         <figure class="hero__photo">
           <img src="./images/david-kate.jpg" alt="David Kane with pro player Kate Fahey at a pro event" loading="eager">
@@ -92,12 +95,31 @@
       <div class="container">
         <div class="intro">
           <p class="kicker">Lessons</p>
-          <h2>Two ways to train</h2>
-          <p class="lede">Every session is one hour, and every drill is scored like a match.</p>
+          <h2>Ways to train</h2>
+          <p class="lede">Every 1-hour session turns focused drills into live, scored gameplay so new skills stick when it counts.</p>
         </div>
-        <ul class="num-list">
-          <li><strong>1-on-1 private</strong><span>Fast, focused progress on your weak spots. Adults 18+.</span></li>
-          <li><strong>Foursome clinic</strong><span>You plus three friends. Real doubles, live coaching.</span></li>
+        <!-- Prices also live in app.js (LESSON_RATES): change both together. -->
+        <ul class="grid-2 lesson-cards" role="list">
+          <li class="card">
+            <p class="card__title">1-on-1 Private</p>
+            <p class="card__rate">$80 <small>Adults 18+</small></p>
+            <p>Targeted mechanics and strategy built around your game. Fix specific habits fast and build a repeatable routine.</p>
+          </li>
+          <li class="card">
+            <p class="card__title">2-on-1 Semi-Private</p>
+            <p class="card__rate">$45 <small>per player</small></p>
+            <p>Ideal for couples or tournament partners. Sharpen individual strokes while building court chemistry and positioning.</p>
+          </li>
+          <li class="card">
+            <p class="card__title">3-and-Me <span class="nowrap">(Playing Lesson)</span></p>
+            <p class="card__rate">$35 <small>per player</small></p>
+            <p>Live doubles with your coach on the court. Learn real-time shot selection, court awareness, and point construction under pressure.</p>
+          </li>
+          <li class="card">
+            <p class="card__title">Private Foursome</p>
+            <p class="card__rate">$30 <small>per player</small></p>
+            <p>Bring your regular crew for structured, match-style coaching. Turn your group's weakest patterns into reliable weapons.</p>
+          </li>
         </ul>
         <div class="hero__actions" style="margin-top: var(--space-6);">
           <a class="btn btn--primary" href="./pay.html">See rates and pay</a>
@@ -111,9 +133,9 @@
       <div class="container">
         <p class="kicker">Weekly clinics</p>
         <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Every Tuesday and Thursday</h2>
-        <p class="lede">Rolling sessions, 10am to 2pm. Book a time in that window and I'll confirm by text.</p>
+        <p class="lede">Pick your start time between 10am and 2pm. Structured, game-style reps to sharpen your skills. $30 per player.</p>
         <div class="hero__actions" style="margin-top: var(--space-6);">
-          <a class="btn btn--accent" href="./coaching.html#book">Book a clinic time</a>
+          <a class="btn btn--accent" href="./coaching.html?pick=clinic#book">Book a clinic</a>
         </div>
       </div>
     </section>
@@ -140,7 +162,7 @@
       <div class="container">
         <p class="kicker">Your coach</p>
         <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Coach. Competitor. Islander.</h2>
-        <p class="lede">An amateur competitor with podium finishes across WA, OR, CA and BC who coaches total beginners through tournament players.</p>
+        <p class="lede">An amateur competitor with podium finishes across WA, OR, CA and BC. Whether you're picking up a paddle for the first time or preparing for 3.5+ tournaments, every session is built around clear progress.</p>
         <figure class="photo" style="margin-top: var(--space-6); max-width: 360px;">
           <img src="./images/david-headshot.jpg" alt="Coach David Kane in a white cap" loading="lazy" style="aspect-ratio: 4/5; object-position: top;">
         </figure>
@@ -154,7 +176,7 @@
         <p class="kicker">Youth Academy · Dates to be announced</p>
         <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">The island's first youth pickleball program</h2>
         <p class="lede">Ages 10+, sixteen players, and a wristband ladder they'll want to climb. Dates coming soon, and a co-coach the kids already love.</p>
-        <p style="margin-top: var(--space-6);"><a href="./academy.html" style="font-weight: 700;">See the Academy →</a></p>
+        <p style="margin-top: var(--space-6);"><a href="./academy.html?pick=waitlist#register-form" style="color: var(--color-primary); font-weight: 700;">Get notified when dates drop →</a></p>
       </div>
     </section>
   </main>
@@ -182,6 +204,6 @@
     <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Give a lesson</a>
   </nav>
 
-  <script src="./app.js?v=20261223a"></script>
+  <script src="./app.js?v=20261223b"></script>
 </body>
 </html>

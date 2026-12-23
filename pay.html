@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://api.fontshare.com">
   <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./style.css?v=20261223a">
+  <link rel="stylesheet" href="./style.css?v=20261223b">
   <link rel="icon" href="./favicon.svg">
 </head>
 <body class="no-action-bar">
@@ -100,14 +100,21 @@
               </span>
             </li>
             <li class="pay-tap" data-pay-item="trio">
-              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>3-player lesson <small>1 hour, 3 players</small></span>
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>3-and-Me playing lesson <small>1 hour, 3 players</small></span>
               <span class="pay-tap__actions">
                 <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
                 <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
               </span>
             </li>
             <li class="pay-tap" data-pay-item="group">
-              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>4-player group <small>1 hour, 4 players</small></span>
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>Private Foursome <small>1 hour, 4 players</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap" data-pay-item="clinic">
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>Weekly clinic <small>Tuesday or Thursday</small></span>
               <span class="pay-tap__actions">
                 <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
                 <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
@@ -132,6 +139,7 @@
                 <button type="button" class="chip" role="radio" data-qr-item="semi" aria-checked="false">2 players</button>
                 <button type="button" class="chip" role="radio" data-qr-item="trio" aria-checked="false">3 players</button>
                 <button type="button" class="chip" role="radio" data-qr-item="group" aria-checked="false">4 players</button>
+                <button type="button" class="chip" role="radio" data-qr-item="clinic" aria-checked="false">Weekly clinic</button>
                 <button type="button" class="chip" role="radio" data-qr-item="custom" aria-checked="true">Other amount</button>
               </div>
               <div class="venmo-qr__code" data-qr-target role="img" aria-label="Venmo QR code"></div>
@@ -169,6 +177,6 @@
   </footer>
 
   <script src="./vendor/qrcode-generator.min.js"></script>
-  <script src="./app.js?v=20261223a"></script>
+  <script src="./app.js?v=20261223b"></script>
 </body>
 </html>
