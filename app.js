@@ -50,7 +50,7 @@ var LESSON_RATES = {
   semi: 45,      // 1 hour, 2 players, per player
   trio: 35,      // 1 hour, 3 players, per player
   group: 30,     // 1 hour, 4 players, per player
-  clinic: 30     // weekly Tuesday / Thursday clinic, per player
+  clinic: 30     // 1 hour, weekly Tuesday / Thursday clinic, per player
 };
 var PER_PLAYER = { semi: true, trio: true, group: true, clinic: true };
 
@@ -74,7 +74,7 @@ var STRIPE_LINKS = {
   semi: 'https://buy.stripe.com/9B6cN48246AS1L93Uk0RG03',     // 1 hour, 2 players
   trio: 'https://buy.stripe.com/14A9AS6Y08J0blJ8aA0RG07',     // 1 hour, 3 players
   group: 'https://buy.stripe.com/7sY5kCbeg9N43ThduU0RG06',    // 1 hour, 4 players
-  clinic: '',    // Weekly clinic, $30 per player (link still to come)
+  clinic: 'https://buy.stripe.com/7sY5kCbeg9N43ThduU0RG06',   // weekly clinic, 1 hour: same $30 link as the 4-player lesson
   standard: '',  // Academy Standard Entry, $179
   pro: ''        // Academy Pro Tier, $269
 };
