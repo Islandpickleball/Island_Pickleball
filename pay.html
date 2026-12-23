@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SEFFZ6NWVW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SEFFZ6NWVW');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson Rates &amp; Payment | Island Pickleball</title>
+  <meta name="description" content="Island Pickleball lesson rates for 1 to 4 players. Pay in one tap with Venmo, card or Apple Pay.">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=boska@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./style.css?v=20261223a">
+  <link rel="icon" href="./favicon.svg">
+</head>
+<body class="no-action-bar">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">
+        <svg class="brand__mark" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="14.5" fill="var(--color-accent)"/>
+          <circle cx="16" cy="16" r="14.5" fill="none" stroke="var(--color-primary)" stroke-width="1.4"/>
+          <circle cx="11" cy="11" r="1.7" fill="var(--color-primary)"/>
+          <circle cx="21" cy="11" r="1.7" fill="var(--color-primary)"/>
+          <circle cx="16" cy="16" r="1.7" fill="var(--color-primary)"/>
+          <circle cx="11" cy="21" r="1.7" fill="var(--color-primary)"/>
+          <circle cx="21" cy="21" r="1.7" fill="var(--color-primary)"/>
+        </svg>
+        <span class="brand__name">Island Pickleball<small>San Juan Islands, WA</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
+          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
+          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="nav__link" href="./pay.html" aria-current="page">Pay</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
+      <ul class="mobile-nav__list" role="list">
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
+        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
+        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
+        <li><a class="mobile-nav__link" href="./pay.html" aria-current="page">Pay for a Lesson</a></li>
+      </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Lesson rates &amp; payment</p>
+        <h1 class="page-hero__title">Pay in one tap</h1>
+        <p class="page-hero__lede">Already booked with David? Tap your lesson to pay with Venmo, or by card or Apple Pay. Buying for someone else? Get a <a href="./gifts.html#buy">gift card</a> instead.</p>
+      </div>
+    </section>
+
+    <section class="section section--offset" id="pay">
+      <div class="container">
+        <!-- Rates, Venmo handle and Stripe links are set in app.js (PAYMENT SETTINGS). -->
+        <div class="pay">
+          <ul class="pay__list" role="list">
+            <li class="pay-tap" data-pay-item="private">
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>Private lesson <small>1 hour, 1 player</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap" data-pay-item="semi">
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>Semi-private lesson <small>1 hour, 2 players</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap" data-pay-item="trio">
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>3-player lesson <small>1 hour, 3 players</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap" data-pay-item="group">
+              <span class="pay-tap__name"><span class="pay-tap__rate" data-pay-rate></span>4-player group <small>1 hour, 4 players</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+            <li class="pay-tap pay-tap--plain" data-pay-item="custom">
+              <span class="pay-tap__name">Another amount <small>Extra time, a balance, anything else</small></span>
+              <span class="pay-tap__actions">
+                <a class="pay-tap__go" data-pay-venmo href="#" rel="noopener">Pay with Venmo</a>
+                <a class="pay-tap__card" data-pay-card data-show="false" href="#" target="_blank" rel="noopener">Card or Apple Pay</a>
+              </span>
+            </li>
+          </ul>
+          <p class="pay__hint">Venmo buttons open the app to <strong class="nowrap" data-venmo-handle></strong> with the amount and a note filled in. Card or Apple Pay opens a secure Stripe checkout. In a group lesson, each player pays their own share. Paying for someone else? Add their name to the note.</p>
+
+          <details class="expand venmo-qr" data-qr-panel>
+            <summary>Scan a QR code instead</summary>
+            <div class="venmo-qr__body">
+              <p class="venmo-qr__help">On a computer, or paying on someone else's phone? Pick the lesson, then scan with your phone's camera.</p>
+              <div class="venmo-qr__chips" role="radiogroup" aria-label="QR code for">
+                <button type="button" class="chip" role="radio" data-qr-item="private" aria-checked="false">1 player</button>
+                <button type="button" class="chip" role="radio" data-qr-item="semi" aria-checked="false">2 players</button>
+                <button type="button" class="chip" role="radio" data-qr-item="trio" aria-checked="false">3 players</button>
+                <button type="button" class="chip" role="radio" data-qr-item="group" aria-checked="false">4 players</button>
+                <button type="button" class="chip" role="radio" data-qr-item="custom" aria-checked="true">Other amount</button>
+              </div>
+              <div class="venmo-qr__code" data-qr-target role="img" aria-label="Venmo QR code"></div>
+              <p class="venmo-qr__caption" data-qr-caption></p>
+            </div>
+          </details>
+
+          <!-- Card / Apple Pay: hidden until a Stripe link is set in app.js -->
+          <div class="pay__card" id="stripe-pay" data-show="false">
+            <p class="pay__or">Paying another amount by card?</p>
+            <a class="btn btn--ghost btn--lg pay__card-btn" id="stripe-btn" href="#" target="_blank" rel="noopener">Pay with card or Apple Pay</a>
+          </div>
+
+          <p class="form__note">Questions about a payment? Call or text (360) 605-0634.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__short">
+      <p class="footer__brand-name">Island Pickleball</p>
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift card</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./pay.html">Pay for a Lesson</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
+    </div>
+  </footer>
+
+  <script src="./vendor/qrcode-generator.min.js"></script>
+  <script src="./app.js?v=20261223a"></script>
+</body>
+</html>
