@@ -150,6 +150,24 @@ function venmoUrl(item) {
     });
   }
 
+  // ============ Fields that only apply to one form option ============
+  // <div class="field" data-show-for="clinic"> shows only while the
+  // <option data-pick="clinic"> in the same form is selected.
+  document.querySelectorAll('[data-show-for]').forEach(function (field) {
+    var form = field.closest('form');
+    var option = form && form.querySelector('option[data-pick="' + field.getAttribute('data-show-for') + '"]');
+    if (!option) return;
+    var sync = function () {
+      field.hidden = !option.selected;
+      // Disabled inputs are left out of the submission.
+      field.querySelectorAll('input, select, textarea').forEach(function (i) { i.disabled = field.hidden; });
+    };
+    option.closest('select').addEventListener('change', sync);
+    form.addEventListener('reset', function () { setTimeout(sync, 0); });
+    window.addEventListener('pageshow', sync); // browsers can restore the choice on Back
+    sync();
+  });
+
   // ============ Venmo QR panels ============
   // Draws a QR code (via vendor/qrcode-generator.min.js) for a Venmo link.
   function drawQR(panel, item) {
@@ -228,13 +246,22 @@ function venmoUrl(item) {
   }
 
   // ============ Form engine ============
+  // Messages stay hidden, even if the stylesheet fails to load, until shown here.
+  function setShown(el, show) {
+    if (!el) return;
+    el.hidden = !show;
+    el.setAttribute('data-show', show ? 'true' : 'false');
+  }
   function showState(form, state) {
     var success = form.querySelector('.form__success');
     var error = form.querySelector('.form__error');
     var pending = form.querySelector('.form__pending');
-    if (success) success.setAttribute('data-show', state === 'success' ? 'true' : 'false');
-    if (error) error.setAttribute('data-show', state === 'error' ? 'true' : 'false');
-    if (pending) pending.setAttribute('data-show', state === 'pending' ? 'true' : 'false');
+    setShown(success, state === 'success');
+    setShown(error, state === 'error');
+    setShown(pending, state === 'pending');
+    // The messages sit above the fields, so bring the result into view.
+    var result = state === 'success' ? success : state === 'error' ? error : null;
+    if (result) result.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
   }
 
   document.querySelectorAll('form[data-service]').forEach(function (form) {
@@ -254,7 +281,7 @@ function venmoUrl(item) {
       if (!endpoint || endpoint.indexOf('REPLACE_ME') !== -1) {
         var unconfigured = form.querySelector('.form__unconfigured');
         if (unconfigured) {
-          unconfigured.setAttribute('data-show', 'true');
+          setShown(unconfigured, true);
           unconfigured.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
         return;
