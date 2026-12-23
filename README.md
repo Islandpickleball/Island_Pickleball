@@ -19,6 +19,7 @@ Static multi-page site for Island Pickleball. No build step — open any page lo
 | `contact.html` | Contact routes, QR code |
 
 Shared files: `base.css` + `style.css` (styling), `app.js` (mobile menu + form behavior), `favicon.svg`, `images/`.
+The logo lives in `images/logo/`: `logo.svg` (header), `logo-on-dark.svg` (footer) and `apple-touch-icon.png` (phone home screen).
 
 ## Editing
 
