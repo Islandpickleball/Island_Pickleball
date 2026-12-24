@@ -11,177 +11,50 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Island Pickleball — David Kane, San Juan Islands</title>
-  <meta name="description" content="Meet David Kane, PPR Certified pickleball coach in the San Juan Islands.">
+  <title>Island Pickleball</title>
+  <meta name="description" content="Site under construction, check back after the holidays.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./base.css?v=20261224a">
-  <link rel="stylesheet" href="./style.css?v=20261224b">
-  <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="./images/logo/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1.5rem;
+      background: #faf8f2;
+      color: #14201c;
+      font-family: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
+      text-align: center;
+    }
+    main { max-width: 44rem; }
+    img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto 3rem; }
+    h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.15; text-wrap: balance; }
+    a {
+      display: inline-block;
+      margin-top: 2.5rem;
+      padding: 1rem 2rem;
+      border-radius: 0.5rem;
+      background: #164b41;
+      color: #f7f5ec;
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover { background: #0e372f; }
+    a:focus-visible { outline: 3px solid #45510a; outline-offset: 3px; }
+  </style>
 </head>
 <body>
-
-  <header class="header">
-    <div class="container header__inner">
-      <a class="brand" href="./index.html">
-        <img class="brand__logo" src="./images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
-      </a>
-      <nav class="nav" aria-label="Main">
-        <ul class="nav__list" role="list">
-          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
-          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
-          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
-          <li><a class="nav__link" href="./about.html" aria-current="page">About David</a></li>
-          <li><a class="nav__link" href="./pay.html">Pay</a></li>
-          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
-        </ul>
-      </nav>
-      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
-        <span class="burger__label">Menu</span>
-        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
-      </button>
-    </div>
-    <div class="container mobile-nav" id="mobile-nav" data-open="false">
-      <ul class="mobile-nav__list" role="list">
-        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
-        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
-        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
-        <li><a class="mobile-nav__link" href="./about.html" aria-current="page">About David</a></li>
-        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
-      </ul>
-      <p class="mobile-nav__more">More from the island</p>
-      <ul class="mobile-nav__chips" role="list">
-        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
-        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
-        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
-        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
-        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
-        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
-      </ul>
-      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
-    </div>
-  </header>
-
+  <!-- Temporary holding page. The full site is on the development branch: see README.md. -->
   <main>
-    <section class="page-hero">
-      <div class="container">
-        <p class="kicker">About</p>
-        <h1 class="page-hero__title">Meet David Kane</h1>
-        <p class="page-hero__lede">David Kane is a PPR Certified Coach and competitive amateur player who coaches players in the San Juan Islands.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container split">
-        <figure class="photo">
-          <img src="./images/david-ppa-tour.jpg" alt="David Kane at a PPA Tour event" style="aspect-ratio: 4/5;">
-          <figcaption>David Kane — founder and head coach, at a PPA Tour event where he played as an amateur.</figcaption>
-        </figure>
-        <div class="stack stack--lg">
-          <p class="kicker">Coaching</p>
-          <h2 style="font-size: var(--text-xl);">The coach in your corner</h2>
-          <p>David coaches players from their first rally to preparing for tournaments, one-on-one and in small groups. Every drill is a game with a score, because the fastest way to get better is to compete while you learn.</p>
-          <p>He competes himself across Washington, Oregon, California, and British Columbia — from island club events to amateur divisions at pro events, with regular podium finishes in mixed and men's doubles. What he learns playing comes straight back to his students.</p>
-          <p>Through his contracting company, Island Built (Kane Consulting LLC, WA contractor registration KANECCL811KW), he also builds and resurfaces a handful of private courts each season, by referral, so he knows the game from the surface up. Brands interested in working with Island Pickleball can see our <a href="./partners.html">Partners</a> page.</p>
-          <div class="creds">
-            <span class="cred">PPR Level 1 Certified Coach through Sept 2027</span>
-            <span class="cred">Background-checked annually</span>
-            <span class="cred">National Sports ID Verified through March 2027</span>
-            <span class="cred">USA Pickleball member</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container stack stack--lg">
-        <div>
-          <p class="kicker">On the road</p>
-          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Competing, coaching, connected</h2>
-          <p class="lede">A few photos from the road.</p>
-        </div>
-        <div class="photo-strip">
-          <figure class="photo photo--portrait">
-            <img src="./images/david-orcas-medal.jpg" alt="David Kane with a tournament medal" loading="lazy">
-            <figcaption>Medal day, 2025 tournament season.</figcaption>
-          </figure>
-          <figure class="photo photo--portrait">
-            <img src="./images/david-ben-johns.jpg" alt="David Kane with Ben Johns at a PPA Tour event" loading="lazy">
-            <figcaption>With Ben Johns at a PPA Tour event.</figcaption>
-          </figure>
-          <figure class="photo photo--portrait">
-            <img src="./images/david-anna-leigh.jpg" alt="David Kane with Anna Leigh Waters" loading="lazy">
-            <figcaption>With Anna Leigh Waters, world #1.</figcaption>
-          </figure>
-          <figure class="photo photo--portrait">
-            <img src="./images/david-adam-orcas-2026.jpg" alt="David Kane with Adam at the Orcas Island tournament" loading="lazy">
-            <figcaption>With Adam at the Orcas Island tournament, August 2026.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--offset">
-      <div class="container stack stack--lg">
-        <div>
-          <p class="kicker">Community</p>
-          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Rooted in the islands</h2>
-          <p class="lede">Island Pickleball gives back to the courts and kids that make this place special.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <p class="card__title">School court lines</p>
-            <p>David donated painted pickleball lines on the local elementary school court — supporting youth play at recess, in PE, and after school.</p>
-          </div>
-          <div class="card">
-            <p class="card__title">United Way benefit tournament</p>
-            <p>Organized and ran an island tournament benefiting United Way of San Juan County — competition in service of community.</p>
-          </div>
-          <div class="card">
-            <p class="card__title">Community court fund</p>
-            <p>Use code <strong>CRIslandPickleball</strong> at Pickleball Central for 5% off your order — and 5% comes back to support island court work.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--deep">
-      <div class="container motto">
-        <p class="kicker">What matters here</p>
-        <p class="motto__line">People others are glad to play with</p>
-        <p class="motto__sub">Shot selection and strategy matter, and so does how you play. Our players compete hard and hold themselves to the highest standards of sportsmanship on the court.</p>
-        <div class="hero__actions" style="justify-content: center; margin-top: var(--space-8);">
-          <a class="btn btn--accent btn--lg" href="./coaching.html">Book a Lesson</a>
-          <a class="btn btn--ghost btn--lg" href="./gifts.html">Gift a Lesson</a>
-        </div>
-      </div>
-    </section>
+    <img src="/images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
+    <h1>Site under construction, check back after the holidays</h1>
+    <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3">Buy a gift card</a>
   </main>
-
-  <footer class="footer">
-    <div class="container footer__short">
-      <img class="footer__logo" src="./images/logo/logo-on-dark.svg" width="1058" height="187" alt="Island Pickleball">
-      <p class="footer__motto">Play hard. Be kind.</p>
-      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
-      <ul class="footer__inline" role="list">
-        <li><a href="./coaching.html">Lessons</a></li>
-        <li><a href="./gifts.html">Gift card</a></li>
-        <li><a href="./academy.html">Youth Academy</a></li>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./pay.html">Pay for a Lesson</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-      </ul>
-      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
-    </div>
-  </footer>
-
-  <nav class="action-bar" aria-label="Quick actions">
-    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
-    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Gift a lesson</a>
-  </nav>
-
-  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>
