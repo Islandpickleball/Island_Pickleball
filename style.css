@@ -1,16 +1,17 @@
 /* ============================================================
    ISLAND PICKLEBALL — Design System
    Art direction: Pacific Northwest coastal — deep Salish Sea green,
-   warm sand surfaces, pickleball chartreuse accent. Editorial serif
-   display (Boska) + clean sans body (Satoshi).
+   warm sand surfaces, pickleball chartreuse accent. Atkinson Hyperlegible Next
+   throughout: designed by the Braille Institute for low-vision readers.
+   Readability rules: no text under 16px, no italics or all-caps, dark text.
    ============================================================ */
 
 :root {
   /* Type scale */
-  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
-  --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
-  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
-  --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+  --text-xs: 1rem;
+  --text-sm: 1.125rem;
+  --text-base: clamp(1.1875rem, 1.15rem + 0.2vw, 1.3125rem);
+  --text-lg: clamp(1.3125rem, 1.22rem + 0.5vw, 1.5625rem);
   --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
   --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
   --text-3xl: clamp(2.5rem, 1rem + 4vw, 5rem);
@@ -39,9 +40,9 @@
   --color-divider: #e3dfd2;
   --color-border: #d5d0c0;
 
-  --color-text: #21302b;
-  --color-text-muted: #5c6a64;
-  --color-text-faint: #98a29d;
+  --color-text: #14201c;
+  --color-text-muted: #33403b;
+  --color-text-faint: #4a5751;
   --color-text-inverse: #f7f5ec;
 
   --color-primary: #164b41;
@@ -49,7 +50,7 @@
   --color-primary-soft: #e4ece8;
 
   --color-accent: #c3dc3f;
-  --color-accent-deep: #5c6b0f;
+  --color-accent-deep: #45510a;
   --color-accent-soft: #f0f6d8;
 
   --color-clay: #b3542e;
@@ -71,8 +72,8 @@
   --content-default: 980px;
   --content-wide: 1180px;
 
-  --font-display: 'Boska', 'Georgia', serif;
-  --font-body: 'Satoshi', 'Helvetica Neue', sans-serif;
+  --font-display: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
+  --font-body: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
 }
 
 /* ============ Layout primitives ============ */
@@ -110,17 +111,16 @@
 }
 
 .section--deep p {
-  color: color-mix(in oklab, var(--color-text-inverse) 82%, transparent);
+  color: var(--color-text-inverse);
 }
 
 .kicker {
   font-family: var(--font-body);
   font-size: var(--text-xs);
   font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--color-accent-deep);
   margin-bottom: var(--space-3);
+  max-width: none;
 }
 
 .section--deep .kicker {
@@ -129,8 +129,12 @@
 
 h1, h2, h3 {
   font-family: var(--font-display);
-  font-weight: 500;
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+em {
+  font-style: normal;
 }
 
 .lede {
@@ -140,7 +144,7 @@ h1, h2, h3 {
 }
 
 .section--deep .lede {
-  color: color-mix(in oklab, var(--color-text-inverse) 78%, transparent);
+  color: var(--color-text-inverse);
 }
 
 /* ============ Header ============ */
@@ -188,7 +192,7 @@ h1, h2, h3 {
 .nav__list {
   display: flex;
   align-items: center;
-  gap: var(--space-6);
+  gap: 1.1rem;
 }
 
 .nav__link {
@@ -370,7 +374,6 @@ h1, h2, h3 {
 }
 
 .hero__title em {
-  font-style: italic;
   color: var(--color-primary);
 }
 
@@ -539,13 +542,12 @@ h1, h2, h3 {
 .motto__line {
   font-family: var(--font-display);
   font-size: var(--text-2xl);
-  font-style: italic;
   margin-bottom: var(--space-4);
 }
 
 .motto__sub {
   font-size: var(--text-base);
-  color: color-mix(in oklab, var(--color-text-inverse) 75%, transparent);
+  color: var(--color-text-inverse);
   max-width: 52ch;
   margin-inline: auto;
 }
@@ -610,7 +612,7 @@ h1, h2, h3 {
 
 .section--deep .card p,
 .section--deep .card ul {
-  color: color-mix(in oklab, var(--color-text-inverse) 75%, transparent);
+  color: var(--color-text-inverse);
 }
 
 /* ============ Feature split ============ */
@@ -655,11 +657,19 @@ h1, h2, h3 {
   vertical-align: top;
 }
 
+@media (max-width: 600px) {
+  .table td {
+    padding-inline: var(--space-3);
+    overflow-wrap: anywhere;
+  }
+  .table td:first-child {
+    overflow-wrap: normal;
+  }
+}
+
 .table th {
   font-size: var(--text-xs);
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
   color: var(--color-text-muted);
   background: var(--color-surface-offset);
 }
@@ -713,8 +723,6 @@ h1, h2, h3 {
   color: #1d2a20;
   font-size: var(--text-xs);
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   padding: var(--space-1) var(--space-3);
   border-radius: var(--radius-full);
 }
@@ -722,8 +730,6 @@ h1, h2, h3 {
 .price-card__tier {
   font-size: var(--text-sm);
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--color-text-muted);
   margin-bottom: var(--space-2);
 }
@@ -731,6 +737,7 @@ h1, h2, h3 {
 .price-card__price {
   font-family: var(--font-display);
   font-size: var(--text-2xl);
+  font-weight: 700;
   margin-bottom: var(--space-1);
 }
 
@@ -813,8 +820,6 @@ h1, h2, h3 {
 .ladder__week {
   font-size: var(--text-xs);
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--color-accent-deep);
   margin-bottom: var(--space-1);
 }
@@ -898,8 +903,6 @@ h1, h2, h3 {
   gap: var(--space-2) var(--space-5);
   font-size: var(--text-xs);
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--color-text-muted);
 }
 
@@ -920,8 +923,6 @@ h1, h2, h3 {
   gap: var(--space-2);
   font-size: var(--text-xs);
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--color-primary);
   background: var(--color-primary-soft);
   border-radius: var(--radius-full);
@@ -930,7 +931,7 @@ h1, h2, h3 {
 }
 
 .event__status--soon {
-  color: #8a6d1a;
+  color: var(--color-accent-deep);
   background: var(--color-accent-soft);
 }
 
@@ -1003,7 +1004,6 @@ h1, h2, h3 {
 .pullquote {
   font-family: var(--font-display);
   font-size: var(--text-xl);
-  font-style: italic;
   line-height: 1.35;
   max-width: 34ch;
   padding-left: var(--space-6);
@@ -1019,7 +1019,7 @@ h1, h2, h3 {
 
 .footer {
   background: #0d2b24;
-  color: color-mix(in oklab, var(--color-text-inverse) 82%, transparent);
+  color: var(--color-text-inverse);
   padding-block: var(--space-12);
   margin-top: auto;
 }
@@ -1045,8 +1045,6 @@ h1, h2, h3 {
   font-family: var(--font-body);
   font-size: var(--text-xs);
   font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--color-accent);
   margin-bottom: var(--space-4);
 }
@@ -1058,7 +1056,7 @@ h1, h2, h3 {
 }
 
 .footer a {
-  color: color-mix(in oklab, var(--color-text-inverse) 82%, transparent);
+  color: var(--color-text-inverse);
   text-decoration: none;
   font-size: var(--text-sm);
 }
@@ -1069,7 +1067,6 @@ h1, h2, h3 {
 
 .footer__motto {
   font-family: var(--font-display);
-  font-style: italic;
   font-size: var(--text-lg);
   color: var(--color-text-inverse);
 }
@@ -1114,7 +1111,6 @@ h1, h2, h3 {
 .chip {
   font-size: var(--text-xs);
   font-weight: 600;
-  letter-spacing: 0.04em;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-full);
@@ -1125,7 +1121,7 @@ h1, h2, h3 {
 .section--deep .chip {
   background: rgba(247, 245, 236, 0.06);
   border-color: rgba(247, 245, 236, 0.2);
-  color: color-mix(in oklab, var(--color-text-inverse) 80%, transparent);
+  color: var(--color-text-inverse);
 }
 
 .photo-note {
@@ -1358,8 +1354,6 @@ h1, h2, h3 {
   padding: 2px var(--space-3);
   font-size: var(--text-xs);
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: var(--color-text);
 }
 
@@ -1410,8 +1404,6 @@ h1, h2, h3 {
 .paddle-card__best {
   font-size: var(--text-xs);
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--color-accent-deep);
 }
 .paddle-card__name { font-family: var(--font-display); font-size: var(--text-lg); }
@@ -1510,8 +1502,6 @@ html, body { overflow-x: clip; }
   margin-top: var(--space-6);
   font-size: var(--text-xs);
   font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--color-accent-deep);
 }
 .mobile-nav__chips { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
@@ -1623,7 +1613,6 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   border-left: 3px solid var(--color-accent);
   background: var(--color-accent-soft);
   border-radius: 0 var(--radius-md) var(--radius-md) 0;
-  font-style: italic;
 }
 
 /* Featured photo in a page hero */
@@ -1717,7 +1706,7 @@ body.no-action-bar { padding-bottom: 0; }
 @media (min-width: 768px) { .academy-payment { padding: var(--space-8); } }
 .nowrap { white-space: nowrap; }
 .pay a:not(.pay-tap__go):not(.pay-tap__card):not(.btn), .page-hero__lede a { color: var(--color-primary); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-.pay-tap__rate { float: right; margin-left: var(--space-3); font-family: var(--font-display); font-size: var(--text-lg); font-weight: 400; color: var(--color-primary); }
+.pay-tap__rate { float: right; margin-left: var(--space-3); font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; color: var(--color-primary); }
 .pay-tap__rate:empty { display: none; }
 @media (min-width: 768px) { .pay-tap__name { flex: 1; } .pay-tap__rate { margin-right: var(--space-5); } }
-.pay-tap__rate small { display: block; font-family: var(--font-body); font-size: var(--text-xs); color: var(--color-text-muted); text-align: right; }
+.pay-tap__rate small { display: block; font-weight: 400; font-family: var(--font-body); font-size: var(--text-xs); color: var(--color-text-muted); text-align: right; }
