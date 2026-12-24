@@ -6,10 +6,10 @@ Static multi-page site for Island Pickleball. No build step — open any page lo
 
 | Page | Purpose |
 |---|---|
-| `index.html` | Home — coaching first: lessons, gift certificates, paddle picks |
+| `index.html` | Home — coaching first: lessons, gift certificates, recommended paddles |
 | `coaching.html` | Lessons — sessions and booking |
 | `gifts.html` | Gift certificates (sold through Gift Up) |
-| `paddles.html` | Paddle Picks — recommended paddles with affiliate links |
+| `paddles.html` | Recommended paddles page with affiliate links |
 | `partners.html` | Media kit page for brand partners |
 | `courts.html` | Court building, by referral (footer only) |
 | `academy.html` | Youth Academy (ages 10+) — pricing, wristband ladder, registration |
