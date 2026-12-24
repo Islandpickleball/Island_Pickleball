@@ -11,217 +11,50 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pickleball Lessons in the San Juan Islands | Island Pickleball</title>
-  <meta name="description" content="1-on-1, semi-private and Private Foursome pickleball lessons with PPR Certified Coach David Kane in the San Juan Islands.">
+  <title>Island Pickleball</title>
+  <meta name="description" content="Site upgrades underway.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./base.css?v=20261224a">
-  <link rel="stylesheet" href="./style.css?v=20261224b">
-  <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="./images/logo/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1.5rem;
+      background: #faf8f2;
+      color: #14201c;
+      font-family: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
+      text-align: center;
+    }
+    main { max-width: 44rem; }
+    img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto 3rem; }
+    h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.15; text-wrap: balance; }
+    a {
+      display: inline-block;
+      margin-top: 2.5rem;
+      padding: 1rem 2rem;
+      border-radius: 0.5rem;
+      background: #164b41;
+      color: #f7f5ec;
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover { background: #0e372f; }
+    a:focus-visible { outline: 3px solid #45510a; outline-offset: 3px; }
+  </style>
 </head>
 <body>
-
-  <header class="header">
-    <div class="container header__inner">
-      <a class="brand" href="./index.html">
-        <img class="brand__logo" src="./images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
-      </a>
-      <nav class="nav" aria-label="Main">
-        <ul class="nav__list" role="list">
-          <li><a class="nav__link" href="./coaching.html" aria-current="page">Lessons</a></li>
-          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
-          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
-          <li><a class="nav__link" href="./about.html">About David</a></li>
-          <li><a class="nav__link" href="./pay.html">Pay</a></li>
-          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
-        </ul>
-      </nav>
-      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
-        <span class="burger__label">Menu</span>
-        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
-      </button>
-    </div>
-    <div class="container mobile-nav" id="mobile-nav" data-open="false">
-      <ul class="mobile-nav__list" role="list">
-        <li><a class="mobile-nav__link" href="./coaching.html" aria-current="page">Lessons</a></li>
-        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
-        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
-        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
-        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
-      </ul>
-      <p class="mobile-nav__more">More from the island</p>
-      <ul class="mobile-nav__chips" role="list">
-        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
-        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
-        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
-        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
-        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
-        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
-      </ul>
-      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
-    </div>
-  </header>
-
+  <!-- Temporary holding page. The full site is on the development branch: see README.md. -->
   <main>
-    <section class="page-hero">
-      <div class="container">
-        <p class="kicker">Lessons in the San Juan Islands</p>
-        <h1 class="page-hero__title">Coaching that feels like playing.</h1>
-        <p class="page-hero__lede">Every session is built around your game and scored like a match.</p>
-      </div>
-    </section>
-
-    <!-- WEEKLY CLINICS: every Tuesday and Thursday, rolling sessions 10am to 2pm -->
-    <section class="section section--tight section--deep" id="clinics">
-      <div class="container">
-        <p class="kicker">Weekly clinics</p>
-        <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Every Tuesday and Thursday</h2>
-        <p class="lede">Pick your start time between 10am and 2pm. Structured, game-style reps to sharpen your skills. 1 hour, $30 per player.</p>
-        <div class="hero__actions" style="margin-top: var(--space-6);">
-          <a class="btn btn--accent" href="?pick=clinic#book">Book a clinic</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--offset" id="sessions">
-      <div class="container">
-        <div class="intro">
-          <p class="kicker">Sessions</p>
-          <h2>Pick your session</h2>
-          <p class="lede">Every session is one hour.</p>
-        </div>
-        <!-- Prices also live in app.js (LESSON_RATES): change both together. -->
-        <ul class="grid-2 lesson-cards" role="list">
-          <li class="card">
-            <p class="card__title">1-on-1 Private</p>
-            <p class="card__rate">$80 <small>Adults 18+</small></p>
-            <p>Targeted mechanics and strategy built around your game. Fix specific habits fast and build a repeatable routine.</p>
-          </li>
-          <li class="card">
-            <p class="card__title">2-on-1 Semi-Private</p>
-            <p class="card__rate">$45 <small>per player</small></p>
-            <p>Ideal for couples or tournament partners. Sharpen individual strokes while building court chemistry and positioning.</p>
-          </li>
-          <li class="card">
-            <p class="card__title">3-and-Me <span class="nowrap">(Playing Lesson)</span></p>
-            <p class="card__rate">$35 <small>per player</small></p>
-            <p>Live doubles with your coach on the court. Learn real-time shot selection, court awareness, and point construction under pressure.</p>
-          </li>
-          <li class="card">
-            <p class="card__title">Private Foursome</p>
-            <p class="card__rate">$30 <small>per player</small></p>
-            <p>Bring your regular crew for structured, match-style coaching. Turn your group's weak spots into strengths.</p>
-          </li>
-        </ul>
-        <div class="hero__actions" style="margin-top: var(--space-6);">
-          <a class="btn btn--primary" href="./pay.html">See rates and pay</a>
-        </div>
-        <p class="price-note">In group sessions, each player pays their own share. Youth 10+ join youth-only clinics.</p>
-        <p class="price-note">Pay with Venmo, card or Apple Pay. Gifting a lesson? Get a <a href="./gifts.html#buy">gift card</a> for any amount.</p>
-      </div>
-    </section>
-
-    <!-- PERKS: paddle demo, and AI video (coming soon, not offered yet, no price) -->
-    <section class="section">
-      <div class="container grid-2">
-        <div class="card" id="paddle-demo">
-          <p class="card__title">Free with any lesson: paddle demo</p>
-          <p>Thinking about a new paddle? Try current models from my bag during your lesson and feel the difference before you buy. See my <a href="./paddles.html">recommended paddles</a>.</p>
-        </div>
-        <div class="card" id="ai-video">
-          <p class="card__title">Coming soon: AI-analyzed video</p>
-          <p>Soon you'll be able to get AI-analyzed video of your training sessions, games and lessons, with shot-by-shot stats, highlights and where you're winning and losing points. Ask me about it at your next session.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="intro">
-          <p class="kicker">How a session works</p>
-          <h2>Every drill is a game</h2>
-        </div>
-        <ol class="num-list">
-          <li><strong>Warm up with a purpose</strong><span>Dinking and drop games with a score from the first ball.</span></li>
-          <li><strong>One skill, drilled as a game</strong><span>Third-shot drops, resets, speed-ups, serve and return. Each drill has points, a winner and a ladder.</span></li>
-          <li><strong>Play it live</strong><span>Short games where the skill you just drilled earns bonus points.</span></li>
-          <li><strong>Leave with one thing</strong><span>A clear focus to practice before next time.</span></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section section--deep">
-      <div class="container">
-        <p class="kicker">Why it works</p>
-        <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-3);">Skill, strategy, and a quiet mind.</h2>
-        <p>Most players don't lose points because they forgot how to hit a dink—they lose them by overthinking the last mistake or rushing the next shot. We build clean mechanics and smart shot selection, then test them in live, scored play so you learn to stay present, reset fast, and trust your game when it matters.</p>
-        <p class="pullquote" style="margin-top: var(--space-6);">Mindset is what holds up at 9–9.</p>
-        <p style="margin-top: var(--space-6);"><a href="./about.html" style="color: var(--color-accent); font-weight: 700;">Meet your coach →</a></p>
-      </div>
-    </section>
-
-    <section class="section section--offset" id="book">
-      <div class="container">
-        <div class="intro">
-          <p class="kicker">Booking</p>
-          <h2>Get on the calendar</h2>
-          <p class="lede">Tell me what you're working on and when you can play. I'll confirm by text within a day.</p>
-        </div>
-        <form class="form" data-service="coaching">
-          <div class="form__pending" role="status" hidden>Sending…</div>
-          <div class="form__success" role="status" hidden>Thanks — I got your lesson request and will confirm your session by text. Eager to get on court sooner? Call or text (360) 605-0634.</div>
-          <div class="form__error" role="alert" hidden>Something went wrong sending your request — please try again, or call or text (360) 605-0634.</div>
-          <div class="form__unconfigured" role="alert" hidden>This form isn't connected yet — we're finishing setup. Call or text (360) 605-0634 to book directly.</div>
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
-          <div class="form__row form__row--2">
-            <div class="field"><label for="c-name">Name</label><input id="c-name" type="text" required name="c-name"></div>
-            <div class="field"><label for="c-phone">Phone</label><input id="c-phone" type="tel" required name="c-phone"></div>
-          </div>
-          <div class="field"><label for="c-type">Session type</label>
-            <select id="c-type" required name="c-type">
-              <option>1-on-1 Private (1 player)</option>
-              <option>Semi-private (2 players)</option>
-              <option>3-and-Me playing lesson (3 players)</option>
-              <option>Private Foursome (4 players)</option>
-              <option data-pick="clinic">Weekly clinic (Tuesday or Thursday, 10am to 2pm)</option>
-              <option>Youth group clinic (ages 10+)</option>
-              <option>Redeem a gift card</option>
-            </select>
-          </div>
-          <div class="field" data-show-for="clinic" hidden><label for="c-clinic-time">Clinic day and start time</label><input id="c-clinic-time" type="text" name="c-clinic-time" placeholder="Tuesday at 11am" autocomplete="off"></div>
-          <div class="field"><label for="c-gift">Gift card code (optional)</label><input id="c-gift" type="text" name="c-gift" autocomplete="off"></div>
-          <div class="field"><label for="c-notes">What are you working on, and when can you play?</label><textarea id="c-notes" rows="3" name="c-notes"></textarea></div>
-          <button class="btn btn--primary btn--lg" type="submit">Request a Lesson</button>
-          <p class="form__note">Or skip the form: call or text (360) 605-0634. Already booked? <a href="./pay.html">Pay for your lesson</a>.</p>
-        </form>
-      </div>
-    </section>
+    <img src="/images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
+    <h1>Site upgrades underway</h1>
+    <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3">Buy a gift card</a>
   </main>
-
-  <footer class="footer">
-    <div class="container footer__short">
-      <img class="footer__logo" src="./images/logo/logo-on-dark.svg" width="1058" height="187" alt="Island Pickleball">
-      <p class="footer__motto">Play hard. Be kind.</p>
-      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
-      <ul class="footer__inline" role="list">
-        <li><a href="./coaching.html">Lessons</a></li>
-        <li><a href="./gifts.html">Gift card</a></li>
-        <li><a href="./academy.html">Youth Academy</a></li>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./pay.html">Pay for a Lesson</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-      </ul>
-      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
-    </div>
-  </footer>
-
-  <nav class="action-bar" aria-label="Quick actions">
-    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
-    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Gift a lesson</a>
-  </nav>
-
-  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>
