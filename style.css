@@ -6,6 +6,35 @@
    Readability rules: no text under 16px, no italics or all-caps, dark text.
    ============================================================ */
 
+/* Atkinson's own zero has a slash through it. This one-character font (weights
+   400 to 700) swaps in a plain zero. Adapted from Atkinson Hyperlegible Next,
+   Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors,
+   SIL Open Font License 1.1: https://openfontlicense.org */
+@font-face {
+  font-family: 'Plain Zero';
+  font-weight: 400;
+  unicode-range: U+0030;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAKcAA4AAAAABVQAAAJIAAIAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgP1NUQVRIADQRCApkgQEBNgIkAwgLBgAEIAWEKAcgG3gEIC4KbGPa4EVAH0AOlVCL9JxZKKwfvUeo5ATBGm12715U0zuiSUQSJLFOs2aa8EwkUwqNjEdvL/uuvenHjS1Q5QjZHeSOm742N2Atp8WIGfddgDAZuAfbYOSs869pEM//Nfmu7RosekE+g6gCvDdLX9uIP9A82obRYAOc2cxdXJrv2sZdQazOKlCrXx+xbe/kBhqUsLICCNSaNKBEAWu74rCCDuJxUGZHPKKCvKNTAPamIHEaFpKcCnmc46+EP5gw0U/LoPgaLyAgfuklDCsLoVqiXQnjSlfDiAUuvpOJaqHUroyMIh4hP0AhZNSAAIkCeiKgrRgGytbA3FbMbeUjAbFYfngTSFAiMQysAqAEZHOzcyeZm+3d/efXTjs3h2rv2PzOua3NJ4rz5edaB286eVf29O7evzb5duoBXsyuX8CnASCQttzFV9uZ9s3/q4viJ+DzRfdZwI+r9m9W9k/7Su+gUoLgdbN5i0BaCQonuJ3ZZAHdAmlY3Aeral1TFmUNFimlMOpfSo0xOFluSZUmMyU2WpsjpqA+blWikHs7VI09O61GbbxlK6K9MWKhCJOmTITUaHH+GdKNCJI2sVRMsYgiHXijISODQjG3uUtn0Cv+/y4YJIE8TNpUYBFiWNKACGOatWTcuFCMRQquMR6SGxciJJRBAaIwa5xzME9GRcIotXjQISvjUHzSRcnEVOJJ3CBXM1FsThtJxCIGPmrGhInLdBMNqSPbmZi3uMlCY4gRuoef0DzEHGri6vI/cyhlYOW99Rw=) format('woff2');
+}
+@font-face {
+  font-family: 'Plain Zero';
+  font-weight: 500;
+  unicode-range: U+0030;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAKwAA4AAAAABVwAAAJcAAIAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgP1NUQVREADQRCApkgQEBNgIkAwgLBgAEIAWENAcgG4AEIK4GbGMY+iHeRWY92myYLzZkGM2Pnh2hkvPQ/360O/PfimpSTUAzTzSxTuNsRBsJrxYDGY/e7P7ntg1NZBLvR9QbzaVNbmK3b0hv5IDPu60/IiuVEIkssoRp4i0hdmKVyoV49WKcEC7udwFqJimGtDJ0b1li+n/zf02+KIp+3njkZxC5SB3g15WvTT/QPNqG0WDDoc3OlWn69DDBbapYnVWg0bAS9RAPCuQV+D8g0GhWmVYCV7gpHhuKhcdBycn4pYa8ZzVQHD7CxEWMk5QNTZzjL8XPkva8+yfVx/iBgPiWT8G4lBDqJbppmKbd6ocHwbUVC6kXinYqRIlfqISMBhAgUaFbSpAzbZyitAeWurj6AgoRfngbSFCQGKdYpYACyPZ2cWpNDmPoVynsS6mNIce02aeU2J9DfXrhk7LH22a0T9K0idufOuc4m7pnOWncW3N9YvLs82wNCgTSgfvbte39rq+qr/D+RP8lKHw51f3JZstz1itQK0HwsvV8WEAbxcApCjLbrBT0qkjj4AG6qtFtKVEa8AfXCJP+RmqN0emSMmrNZk5vtZFTHUFz3CGkEI+QeuLlaQ0a4y0OQokvxuNwCURX21Qa+/x9xJkLEDNCwBPjUIyY+0oAJgQcHmO4iS3wIf6/PQb5gEkgZiTBhRiOKHMJQoKbamlxeASXZGgyoUiLAyFHCNhQTOBa9Ma8NLhyQ7y4YoEL6WIWYs+8Jy49wS10XCWZnGWQTDKBbxhoa1+mFyVA3DIIeczgJg40IcZxA5+wegNYPFJkQdBh4AhF/LMU8B9bFA==) format('woff2');
+}
+@font-face {
+  font-family: 'Plain Zero';
+  font-weight: 600;
+  unicode-range: U+0030;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAKoAA4AAAAABWAAAAJSAAIAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgP1NUQVREADQRCApkgQEBNgIkAwgLBgAEIAWEOAcgG4QEIK4GbGM62EWAlsyYsUbJ1UX6pAxtLf4nI1RyHj6OUe//zcTIpLAFiaIoLFveWTo+bmuCA73Gto1NXcr/JVg79TwWgQKmgJWzlQLPY+ehKrv9WSeNIoyCFMMU9y83uJiTMOS0bD0pMIjzn152/s8FtLDo540jn2GGDnCavl2ZfqDTKjuMBjvBIzvdZoOwV2zqoCpWZxUo16QTW93YO4MGhfAIECjXo0ulBaztLCALHY2zoDAHc0MtebulwRpI7MJUOMdChnP8pfAHQ4YK/sOg4Gs8CIhf+UCbqhBKJRpV0KVypTQxHJ8HGSsVCtViEEW5DqBAyCgDARIFaFQVUNdoAwrLgbFHpnn8hIEb6YfXgASFSLQBkwAUArK2NmiVRYpl4pcsyTIVvSR+p4SaNz9O5p/meeA/jm9uTNo+6drjbBv6EDxnxodNfH52HAACafnjvIvH9qX/Da3gJ+DzUfsAfpz4ZuzxPJXXoFiC4GWTfNKAGjOECwGQWWMCTYbUJu7wVeWuVUVhGe6gYujwL6bqaBkvLInFemII1WZilYPKuAHEIrVx3VJAz04rUx5vsAIV3jiGohFuxFAI+8n5x3BnNIFbRlKG5SGL2/KmIDgZQTHCoeUOCK/o/zvioIQQIdyyEtGQ43FdNEIK3oxBgxSDaKXQgAjKDVIQUjKChCziDQoOpqefZvrZxd22eZmAFeOOKGFY/0aco5Pll8VJJ7HNNvB+E4YMXaaJCoI9cpExouQmTxiAHOWS+IQjTwk5YwXKxLaRgPTHTqBcwKoCj5njAAA=) format('woff2');
+}
+@font-face {
+  font-family: 'Plain Zero';
+  font-weight: 700;
+  unicode-range: U+0030;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAK8AA4AAAAABUwAAAJnAAIAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgP1NUQVREADQRCApkfQE2AiQDCAsGAAQgBYQiByAbagRAPgzwZOTzypMBrJOIhQMl+Cq61ZK+aOzVruYfO0Il5+Gf/VH3vf+HiIBWzU4CI9xmU50UNq/jnq6rtSGWTOJVvDJEGk20vuzrnrwokApeE6EBMTy6wgU+4KGNNADc00No3ucKqAWS6gyWxy5MIZAKNIkwLcAgjfDBPgUg6ouYPVs+dPOfXnb+zwW0sDVYFI18hhmie7N63sbfBhx5NjzBAzyzA+DTbbbHLxhh6kAN1nOBWh26xLoN2/apKOE/GVChMGREglUvHrt5Wb/uNShzqUUqyBd6lrHVA4nD5knEQkpz/KG+zJiZzx+Kb2kIiN+e0KMQQrVEu8SAvHPm7M0Azu2xi4FCqVlAVOYiFEJGDQiQKNCuEJCWelAWAzNlqh4BJ6JRTb9PiUQPpsFfgmzO81cS3VaZeET9lqg38gSe17jOHu1d+bBx5f22OXjw4e5VC2iv+nTdTZk3lK3d9jF509YtXfhlQCCtec9doyv54hf4su4DZPi5bf9ZnZpLqJQgWGqcH/OoaV03wiyzyVy+Hkg92gau1XosL8oa/OHHhT5/uFQdXeMyw1UayhDbaFm2FYP6eA68SrUOpzoDvXlWozYWWIsTEi6TzuAj5sy8waT//iV67GMAxGo+m4nxcAyxSUIALgR0JvmoiR1AzP/9dnFxFqDwEasFfAbO5SFGnOXzCZ6FadPOMPkMAdnUCRw1cwbH6RDQcIzPM3OsLy0TZ5mJy/MDm3mQhFERuy5hYt5+7TS3xCG11jLLwCeWmzEzhXelh4j1miGTEtvzgKkrXLoT2H6+4pMqve3UX5MweeB/ViAAAA==) format('woff2');
+}
+
 :root {
   /* Type scale */
   --text-xs: 1rem;
@@ -72,8 +101,8 @@
   --content-default: 980px;
   --content-wide: 1180px;
 
-  --font-display: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
-  --font-body: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
+  --font-display: 'Plain Zero', 'Atkinson Hyperlegible Next', Verdana, sans-serif;
+  --font-body: 'Plain Zero', 'Atkinson Hyperlegible Next', Verdana, sans-serif;
 }
 
 /* ============ Layout primitives ============ */
@@ -375,6 +404,14 @@ em {
 
 .hero__title em {
   color: var(--color-primary);
+}
+
+.hero__sub {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-primary);
+  margin-bottom: var(--space-5);
 }
 
 .hero__lede {
