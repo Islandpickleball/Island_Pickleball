@@ -11,174 +11,50 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Island Pickleball — San Juan Islands, WA</title>
-  <meta name="description" content="Contact Island Pickleball about lessons, gift cards, the Youth Academy, paddles or partnerships. Call or text (360) 605-0634.">
+  <title>Island Pickleball</title>
+  <meta name="description" content="Site upgrades underway.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./base.css?v=20261224a">
-  <link rel="stylesheet" href="./style.css?v=20261224b">
-  <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="./images/logo/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1.5rem;
+      background: #faf8f2;
+      color: #14201c;
+      font-family: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
+      text-align: center;
+    }
+    main { max-width: 44rem; }
+    img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto 3rem; }
+    h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.15; text-wrap: balance; }
+    a {
+      display: inline-block;
+      margin-top: 2.5rem;
+      padding: 1rem 2rem;
+      border-radius: 0.5rem;
+      background: #164b41;
+      color: #f7f5ec;
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:hover { background: #0e372f; }
+    a:focus-visible { outline: 3px solid #45510a; outline-offset: 3px; }
+  </style>
 </head>
 <body>
-
-  <header class="header">
-    <div class="container header__inner">
-      <a class="brand" href="./index.html">
-        <img class="brand__logo" src="./images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
-      </a>
-      <nav class="nav" aria-label="Main">
-        <ul class="nav__list" role="list">
-          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
-          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
-          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
-          <li><a class="nav__link" href="./about.html">About David</a></li>
-          <li><a class="nav__link" href="./pay.html">Pay</a></li>
-          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
-        </ul>
-      </nav>
-      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
-        <span class="burger__label">Menu</span>
-        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
-      </button>
-    </div>
-    <div class="container mobile-nav" id="mobile-nav" data-open="false">
-      <ul class="mobile-nav__list" role="list">
-        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
-        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
-        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
-        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
-        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
-      </ul>
-      <p class="mobile-nav__more">More from the island</p>
-      <ul class="mobile-nav__chips" role="list">
-        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
-        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
-        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
-        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
-        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
-        <li><a class="mobile-nav__chip" href="./contact.html" aria-current="page">Contact</a></li>
-      </ul>
-      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
-    </div>
-  </header>
-
+  <!-- Temporary holding page. The full site is on the development branch: see README.md. -->
   <main>
-    <section class="page-hero">
-      <div class="container">
-        <p class="kicker">Contact</p>
-        <h1 class="page-hero__title">Let's talk pickleball</h1>
-        <p class="page-hero__lede">Lessons, gift cards, paddles, partnerships, or the Academy: call, text, or choose a topic below.</p>
-      </div>
-    </section>
-
-    <section class="section" id="routes">
-      <div class="container stack stack--lg">
-        <div>
-          <p class="kicker">The fastest route</p>
-          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">What can we help with?</h2>
-          <p class="lede">Call or text is fastest — David answers the same number for everything. Or choose a topic below.</p>
-        </div>
-        <div class="grid-2">
-          <a class="door" href="./coaching.html#book">
-            <span class="door__title">Book a lesson</span>
-            <span class="door__desc">Private lessons, small groups, and weekly clinics. See rates and book.</span>
-            <span class="door__action">Coaching →</span>
-          </a>
-          <a class="door" href="./gifts.html">
-            <span class="door__title">Gift card</span>
-            <span class="door__desc">One gift card, any amount. Delivered by email in minutes.</span>
-            <span class="door__action">Gift Card →</span>
-          </a>
-          <a class="door" href="./paddles.html">
-            <span class="door__title">Paddle questions</span>
-            <span class="door__desc">Not sure what to buy? See my picks, or try a paddle free at your next lesson.</span>
-            <span class="door__action">Recommended paddles →</span>
-          </a>
-          <a class="door" href="./partners.html">
-            <span class="door__title">Brand partnerships</span>
-            <span class="door__desc">Gear, apparel and media partnerships with Island Pickleball.</span>
-            <span class="door__action">Partners →</span>
-          </a>
-          <a class="door" href="./academy.html">
-            <span class="door__title">My child wants to play</span>
-            <span class="door__desc">Academy registration, waitlist, and parent questions.</span>
-            <span class="door__action">Academy →</span>
-          </a>
-          <a class="door" href="./courts.html#quote">
-            <span class="door__title">Court projects</span>
-            <span class="door__desc">Private court builds and resurfacing by Island Built, by referral. Kane Consulting LLC, WA contractor registration KANECCL811KW.</span>
-            <span class="door__action">Courts →</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--offset">
-      <div class="container split">
-        <div class="stack">
-          <p class="kicker">Direct lines</p>
-          <figure class="photo" style="max-width: 220px;">
-            <img src="./images/islandpickleball-qr.png" alt="QR code linking to islandpickleball.org" style="aspect-ratio: 1/1; background: #fff; padding: var(--space-3);">
-            <figcaption>Scan to share Island Pickleball — flyers, court signs, and event handouts.</figcaption>
-          </figure>
-          <h2 style="font-size: var(--text-xl);">Call, text, or write</h2>
-          <div class="table-wrap">
-            <table class="table">
-              <tbody>
-                <tr><td><strong>Phone / text</strong></td><td><a href="tel:+13606050634">(360) 605-0634</a></td></tr>
-                <tr><td><strong>Email</strong></td><td><a href="mailto:info@islandpickleball.org">info@<wbr>islandpickleball.org</a></td></tr>
-                <tr><td><strong>Where</strong></td><td>San Juan Islands, Washington</td></tr>
-                <tr><td><strong>Lessons</strong></td><td>San Juan Islands; location confirmed when you book</td></tr>
-                <tr><td><strong>Academy</strong></td><td>San Juan Island Fairgrounds indoor facility, Friday Harbor</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-        <div class="stack">
-          <p class="kicker">Send a note</p>
-          <h2 style="font-size: var(--text-xl);">General inquiries</h2>
-          <form class="form" data-service="contact">
-            <div class="form__pending" role="status">Sending…</div>
-          <div class="form__success" role="status">Thanks — your note is in. We reply within a day or two; need us sooner? Call or text (360) 605-0634.</div>
-          <div class="form__error" role="alert">Something went wrong sending your note — please try again, or call or text (360) 605-0634.</div>
-          <div class="form__unconfigured" role="alert">This form isn't connected yet — we're finishing setup. Call or text (360) 605-0634 or email info@islandpickleball.org and we'll take care of you directly.</div>
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
-            <div class="form__row form__row--2">
-              <div class="field"><label for="k-name">Name</label><input id="k-name" type="text" required name="k-name"></div>
-              <div class="field"><label for="k-email">Email</label><input id="k-email" type="email" required name="k-email"></div>
-            </div>
-            <div class="field"><label for="k-msg">Message</label><textarea id="k-msg" rows="5" required name="k-msg"></textarea></div>
-            <button class="btn btn--primary btn--lg" type="submit">Send</button>
-          </form>
-        </div>
-      </div>
-    </section>
+    <img src="/images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
+    <h1>Site upgrades underway</h1>
+    <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3">Buy a gift card</a>
   </main>
-
-  <footer class="footer">
-    <div class="container footer__short">
-      <img class="footer__logo" src="./images/logo/logo-on-dark.svg" width="1058" height="187" alt="Island Pickleball">
-      <p class="footer__motto">Play hard. Be kind.</p>
-      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
-      <ul class="footer__inline" role="list">
-        <li><a href="./coaching.html">Lessons</a></li>
-        <li><a href="./gifts.html">Gift card</a></li>
-        <li><a href="./academy.html">Youth Academy</a></li>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./pay.html">Pay for a Lesson</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-      </ul>
-      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
-    </div>
-  </footer>
-
-  <nav class="action-bar" aria-label="Quick actions">
-    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
-    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Gift a lesson</a>
-  </nav>
-
-  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>
