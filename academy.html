@@ -11,50 +11,332 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Island Pickleball</title>
-  <meta name="description" content="Site under construction, check back after the holidays.">
+  <title>Island Pickleball Academy — Youth Pickleball on San Juan Island</title>
+  <meta name="description" content="A 4-week youth pickleball program for ages 10+ on San Juan Island. Real skills, the wristband skill ladder, and the Island Pickleball Cup finale. Play hard. Be kind.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
-  <style>
-    * { box-sizing: border-box; margin: 0; }
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
-      padding: 2rem 1.5rem;
-      background: #faf8f2;
-      color: #14201c;
-      font-family: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
-      text-align: center;
-    }
-    main { max-width: 44rem; }
-    img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto 3rem; }
-    h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.15; text-wrap: balance; }
-    a {
-      display: inline-block;
-      margin-top: 2.5rem;
-      padding: 1rem 2rem;
-      border-radius: 0.5rem;
-      background: #164b41;
-      color: #f7f5ec;
-      font-size: 1.25rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    a:hover { background: #0e372f; }
-    a:focus-visible { outline: 3px solid #45510a; outline-offset: 3px; }
-  </style>
+  <link rel="stylesheet" href="./base.css?v=20261224a">
+  <link rel="stylesheet" href="./style.css?v=20261224b">
+  <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./images/logo/apple-touch-icon.png">
 </head>
-<body>
-  <!-- Temporary holding page. The full site is on the development branch: see README.md. -->
+<body class="no-action-bar">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">
+        <img class="brand__logo" src="./images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
+          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
+          <li><a class="nav__link" href="./academy.html" aria-current="page">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="nav__link" href="./pay.html">Pay</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
+      <ul class="mobile-nav__list" role="list">
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
+        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
+        <li><a class="mobile-nav__link" href="./academy.html" aria-current="page">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
+        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
+      </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
+    </div>
+  </header>
+
   <main>
-    <img src="/images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
-    <h1>Site under construction, check back after the holidays</h1>
-    <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3">Buy a gift card</a>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Island Pickleball Academy</p>
+        <h1 class="page-hero__title">Level up their game</h1>
+        <p class="page-hero__lede">San Juan Island's first dedicated youth pickleball program — structured instruction, athletic development, and high-energy fun for kids ages 10 and up. Dates to be announced.</p>
+        <figure class="photo hero-feature">
+          <img src="./images/david-steph-anna-leigh-ppa-2026.jpg" alt="David and Youth Program Collaborator Stephanie Levasheff with world #1 pro Anna Leigh Waters at a PPA Masters" width="1200" height="1091">
+          <figcaption>David and Youth Program Collaborator Stephanie Levasheff with world #1 pro Anna Leigh Waters at a PPA Masters event.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container stack stack--lg">
+        <div class="split">
+          <div class="stack">
+            <p class="kicker">Why this program</p>
+            <h2 style="font-size: var(--text-xl);">A positive, engaging pathway</h2>
+            <p>We're building a place where island kids learn teamwork, coordination, and a sport they can play for life.</p>
+            <p>Every session combines expert coaching with a gamified progression model, so kids stay motivated and excited to come back each week. Every session starts and ends with our motto: <strong>play hard, be kind.</strong></p>
+          </div>
+          <div class="stack">
+            <figure class="photo">
+              <img src="./images/youth-camp.jpg" alt="Kids learning pickleball at an island youth camp" loading="lazy">
+              <figcaption>Youth summer camp — fundamentals, footwork, and sportsmanship on island courts.</figcaption>
+            </figure>
+            <div class="card">
+              <p class="card__title">The details</p>
+              <ul>
+                <li><strong>Ages:</strong> 10 and up, all skill levels welcome</li>
+                <li><strong>Dates:</strong> to be announced</li>
+                <li><strong>Format:</strong> 4-week cohort, one 1.5-hour session per week</li>
+                <li><strong>Where:</strong> San Juan Island Fairgrounds indoor facility, Friday Harbor</li>
+                <li><strong>Class size:</strong> strictly capped at 16 players — two groups of eight for focused instruction</li>
+                <li><strong>Coaches:</strong> David Kane, PPR Certified &amp; annually background-checked, and Stephanie Levasheff, PPR Certified instructor and Youth Program Collaborator</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEET STEPHANIE -->
+    <section class="section" id="stephanie" style="padding-top: 0;">
+      <div class="container split" style="align-items: start;">
+        <div class="stack">
+          <p class="kicker">Meet Stephanie</p>
+          <h2 style="font-size: var(--text-xl);">Teacher. Coach. Competitor.</h2>
+          <p class="lede">Stephanie Levasheff, Youth Program Collaborator</p>
+        </div>
+        <div class="stack">
+          <p>Stephanie is a PPR Certified pickleball instructor and a Physical Education teacher with a strong background in youth sports, including coaching both tennis and pickleball.</p>
+          <p>She competes, too, with multiple tournament podium finishes. Your player learns from someone who knows how to teach the game and how to compete in it.</p>
+          <p>She cares about more than athletic growth. Kindness, integrity, respect, and good sportsmanship matter just as much to her, on and off the court.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WRISTBAND LADDER -->
+    <section class="section section--offset">
+      <div class="container stack stack--lg">
+        <div>
+          <p class="kicker">The skill ladder</p>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Earn your bands on the court</h2>
+          <p class="lede">Four weeks, four milestones. Each wristband is earned by showing the skill on court.</p>
+        </div>
+        <div class="ladder">
+          <div class="ladder__rung">
+            <span class="band band--w1" aria-hidden="true"></span>
+            <div>
+              <p class="ladder__week">Week 1</p>
+              <p class="ladder__name">The Foundation</p>
+              <p class="ladder__desc">Grip, athletic stance, paddle-to-ball control, and spatial awareness. Milestone: 5 consecutive drop-and-catches and safe, controlled rallying.</p>
+            </div>
+          </div>
+          <div class="ladder__rung">
+            <span class="band band--w2" aria-hidden="true"></span>
+            <div>
+              <p class="ladder__week">Week 2</p>
+              <p class="ladder__name">The Kitchen Control</p>
+              <p class="ladder__desc">Patience, non-volley-zone rules, and soft-touch placement. Milestone: a 10-shot cooperative cross-court dink rally.</p>
+            </div>
+          </div>
+          <div class="ladder__rung">
+            <span class="band band--w3" aria-hidden="true"></span>
+            <div>
+              <p class="ladder__week">Week 3</p>
+              <p class="ladder__name">Serves & Transitions</p>
+              <p class="ladder__desc">A consistent underhand serve, deep returns, and moving forward to the kitchen line. Milestone: a reliable legal serve and deep return.</p>
+            </div>
+          </div>
+          <div class="ladder__rung">
+            <span class="band band--w4" aria-hidden="true"></span>
+            <div>
+              <p class="ladder__week">Week 4</p>
+              <p class="ladder__name">Match Play & Graduation</p>
+              <p class="ladder__desc">Scoring, strategy, and sportsmanship in the Island Pickleball Cup — our end-of-series round robin. Milestone: play a full match, keep score, and show good sportsmanship.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section" id="register">
+      <div class="container stack stack--lg">
+        <div>
+          <p class="kicker">Session details & investment</p>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Choose your track</h2>
+          <p class="lede">Participation never requires the upgrade — every player gets the same coaching, the same gear on court, and the same shot at the wristband ladder.</p>
+        </div>
+        <div class="pricing">
+          <div class="price-card">
+            <p class="price-card__tier">Standard Entry</p>
+            <p class="price-card__price">$179</p>
+            <p class="price-card__per">per player, 4-week series</p>
+            <ul>
+              <li>Full 4-week clinic series (1 session per week)</li>
+              <li>Junior-friendly paddles & equipment provided</li>
+              <li>Official skill-ladder wristband progression</li>
+              <li>Island Pickleball Cup finale & graduation</li>
+            </ul>
+            <a class="btn btn--primary" href="#register-form" data-pick-tier="standard">Request a spot: Standard</a>
+          </div>
+          <div class="price-card price-card--featured">
+            <span class="price-card__flag">Most popular</span>
+            <p class="price-card__tier">Academy Pro Tier</p>
+            <p class="price-card__price">$269</p>
+            <p class="price-card__per">per player, 4-week series</p>
+            <ul>
+              <li>Everything in Standard Entry</li>
+              <li>High-performance carbon fiber paddle to keep</li>
+              <li>Commemorative take-home wristband set</li>
+              <li>Priority registration for future camps & tournaments</li>
+            </ul>
+            <a class="btn btn--accent" href="#register-form" data-pick-tier="pro">Request a spot: Pro Tier</a>
+          </div>
+        </div>
+        <p class="form__note">Pro Tier paddles are verified against the USA Pickleball approved equipment list. Returning families and waitlist members receive a 48-hour early-access window before public registration opens.</p>
+        <p class="form__note">Need a paddle for your player? Ask David at the first session. Want to give the Academy as a gift? Use an <a href="./gifts.html#buy">Island Pickleball Gift Card for any amount</a>.</p>
+      </div>
+    </section>
+
+    <!-- CULTURE -->
+    <section class="section section--deep">
+      <div class="container stack stack--lg">
+        <div class="center">
+          <p class="kicker">Our culture</p>
+          <h2 style="font-size: var(--text-xl);">Play hard. Be kind.</h2>
+        </div>
+        <div>
+          <details class="expand"><summary>Give your best</summary><p>Move your feet, pay attention, try difficult things, and keep working after mistakes.</p></details>
+          <details class="expand"><summary>Stay composed</summary><p>Feel your feelings — then breathe, reset, and choose your next action. Breathe. Reset. Next ball.</p></details>
+          <details class="expand"><summary>Speak with kindness</summary><p>Encourage partners. Respect opponents. No mocking, taunting, or blame.</p></details>
+          <details class="expand"><summary>Play with integrity</summary><p>Be honest, take responsibility, and care more about a fair game than an easy point.</p></details>
+          <details class="expand"><summary>Lift the court</summary><p>Include new players, recognize good play, and leave every court better than you found it.</p></details>
+          <details class="expand"><summary>Belong, first</summary><p>Every player receives the Island Pickleball crew band at their first session — a symbol of belonging, not of skill. Skill bands are earned later, on the court.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOR PARENTS -->
+    <section class="section" id="parents">
+      <div class="container split">
+        <div class="stack">
+          <p class="kicker">For parents & families</p>
+          <h2 style="font-size: var(--text-xl);">Their game. Our example.</h2>
+          <p>We want enthusiastic parents — cheer, smile, and enjoy watching your kids play. Please leave the corrections to the coaches, and cheer good play on both sides of the net.</p>
+          <p>Once dates are set, every parent or guardian reads and signs our Parent & Spectator Code of Conduct when they confirm their child's spot. It's how we protect the joy of the game for every kid on court.</p>
+          <div class="pullquote">This is their game. Our responsibility is to help them love it.</div>
+        </div>
+        <div class="card">
+          <p class="card__title">The courtside promise</p>
+          <ul>
+            <li>Cheer the effort</li>
+            <li>Respect every player</li>
+            <li>Let the coaches coach</li>
+            <li>Let the children play</li>
+          </ul>
+          <p style="margin-top: var(--space-5); font-size: var(--text-sm);"><strong>Their game. Our example.</strong> — that's the adult side of our motto, and every parent gets their own wristband as a welcome gift after signing the code.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRATION FORM -->
+    <section class="section section--offset" id="register-form">
+      <div class="container">
+        <div class="center" style="margin-bottom: var(--space-8);">
+          <p class="kicker">Request a spot</p>
+          <h2 style="font-size: var(--text-xl);">Save a spot in the crew</h2>
+          <p class="lede" style="margin-inline: auto;">Dates are still being set. Request a spot now and we'll be in touch when they're ready. Returning families and waitlist members get 48-hour early access before registration opens to everyone.</p>
+        </div>
+        <form class="form" data-service="academy" style="margin-inline: auto;">
+          <div class="form__pending" role="status">Sending…</div>
+          <div class="form__success" role="status">Request received. You're on the list, and we'll be in touch when dates are set.</div>
+          <div class="form__error" role="alert">Something went wrong sending your request — please try again, or call or text (360) 605-0634.</div>
+          <div class="form__unconfigured" role="alert">This form isn't connected yet — we're finishing setup. Call or text (360) 605-0634 to request a spot directly.</div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
+          <div class="field">
+            <label for="parent-name">Parent / guardian name</label>
+            <input id="parent-name" name="parent-name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="parent-email">Email</label>
+            <input id="parent-email" name="parent-email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+          <div class="field">
+            <label for="parent-mobile">Mobile number <span class="field__optional">(optional)</span></label>
+            <input id="parent-mobile" name="parent-mobile" type="tel" autocomplete="tel" inputmode="tel">
+            <p class="field__hint">For a text when the 48-hour early-access window opens.</p>
+          </div>
+          <div class="form__row form__row--2">
+            <div class="field">
+              <label for="player-name">Player name</label>
+              <input id="player-name" name="player-name" type="text" required>
+            </div>
+            <div class="field">
+              <label for="player-age">Player age</label>
+              <input id="player-age" name="player-age" type="number" inputmode="numeric" min="10" max="17" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="tier">Track</label>
+            <select id="tier" name="tier" required>
+              <option value="standard">Standard Entry — $179</option>
+              <option value="pro">Academy Pro Tier — $269</option>
+              <option value="waitlist" data-pick="waitlist">Just notify me when dates are set</option>
+            </select>
+          </div>
+          <button class="btn btn--primary btn--lg" type="submit">Request a spot</button>
+          <p class="form__note">Nothing to sign today. When dates are announced, you'll get a confirmation link to sign the Parent &amp; Spectator Code of Conduct, liability waiver and media release (opt-in). Questions first? Call or text David at (360) 605-0634.</p>
+        </form>
+        <div class="academy-payment" id="academy-payment" data-show="false">
+          <p class="kicker">Step two: confirm &amp; pay</p>
+          <h3>What happens next</h3>
+          <p class="payment__fallback" data-show="true">Your request is in, and there's nothing to pay today. As soon as we have firm dates, we'll email you to confirm your player's spot. That confirmation step is where you'll sign the code of conduct and waiver and pay for the session.</p>
+          <!-- Shown only when ACADEMY_PAYMENTS_OPEN is true in app.js -->
+          <div class="payment__open" data-show="false">
+            <p>Your spot is held. Pay <strong data-academy-label></strong> to confirm it.</p>
+            <a class="btn btn--lg btn--venmo" id="academy-venmo" href="#" rel="noopener">Pay with Venmo</a>
+            <details class="expand venmo-qr" data-qr-panel>
+              <summary>Scan a QR code instead</summary>
+              <div class="venmo-qr__body">
+                <div class="venmo-qr__code" data-qr-target role="img" aria-label="Venmo QR code"></div>
+                <p class="venmo-qr__caption" data-qr-caption></p>
+              </div>
+            </details>
+            <a class="btn btn--ghost btn--lg payment__btn" data-show="false" href="#" rel="noopener noreferrer" target="_blank">Pay with card or Apple Pay</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="container footer__short">
+      <img class="footer__logo" src="./images/logo/logo-on-dark.svg" width="1058" height="187" alt="Island Pickleball">
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift card</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./pay.html">Pay for a Lesson</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
+    </div>
+  </footer>
+
+  <script src="./vendor/qrcode-generator.min.js"></script>
+  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>
