@@ -406,6 +406,14 @@ em {
   color: var(--color-primary);
 }
 
+.hero__sub {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-primary);
+  margin-bottom: var(--space-5);
+}
+
 .hero__lede {
   font-size: var(--text-lg);
   color: var(--color-text-muted);
