@@ -11,50 +11,119 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Island Pickleball</title>
-  <meta name="description" content="Site upgrades underway.">
+  <title>Pickleball Gift Card, Any Amount | Island Pickleball</title>
+  <meta name="description" content="Gift a pickleball lesson in the San Juan Islands. An Island Pickleball gift card for any amount, delivered by email in minutes.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
-  <style>
-    * { box-sizing: border-box; margin: 0; }
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
-      padding: 2rem 1.5rem;
-      background: #faf8f2;
-      color: #14201c;
-      font-family: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
-      text-align: center;
-    }
-    main { max-width: 44rem; }
-    img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto 3rem; }
-    h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.15; text-wrap: balance; }
-    a {
-      display: inline-block;
-      margin-top: 2.5rem;
-      padding: 1rem 2rem;
-      border-radius: 0.5rem;
-      background: #164b41;
-      color: #f7f5ec;
-      font-size: 1.25rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    a:hover { background: #0e372f; }
-    a:focus-visible { outline: 3px solid #45510a; outline-offset: 3px; }
-  </style>
+  <link rel="stylesheet" href="./base.css?v=20261224a">
+  <link rel="stylesheet" href="./style.css?v=20261224b">
+  <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./images/logo/apple-touch-icon.png">
 </head>
 <body>
-  <!-- Temporary holding page. The full site is on the development branch: see README.md. -->
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">
+        <img class="brand__logo" src="./images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
+          <li><a class="nav__link" href="./gifts.html" aria-current="page">Gift Card</a></li>
+          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="nav__link" href="./pay.html">Pay</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
+      <ul class="mobile-nav__list" role="list">
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
+        <li><a class="mobile-nav__link" href="./gifts.html" aria-current="page">Gift Card</a></li>
+        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
+        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
+      </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
+    </div>
+  </header>
+
   <main>
-    <img src="/images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
-    <h1>Site upgrades underway</h1>
-    <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3">Buy a gift card</a>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Gift card</p>
+        <h1 class="page-hero__title">Give the gift of a better game.</h1>
+        <p class="page-hero__lede">One Island Pickleball gift card, any amount you choose, emailed in minutes. It works for any lesson, clinic or the Youth Academy.</p>
+      </div>
+    </section>
+
+    <!-- One gift card, buyer chooses the amount. The item is managed in the
+         Gift Up dashboard (giftup.com). Lesson rates and payment live on pay.html. -->
+    <section class="section section--offset" id="buy">
+      <div class="container">
+        <div class="intro">
+          <p class="kicker">Buy online</p>
+          <h2>Choose an amount, add a note</h2>
+          <p class="lede">Pick any amount from $30, add a personal note, and we'll email the gift card to you or straight to them. See <a href="./pay.html">lesson rates</a> if you want to match a lesson: a private lesson is $80.</p>
+        </div>
+        <div class="gift-up-target" data-site-id="821340a0-b3c3-4be4-b82e-b322c8f881d3" data-platform="Other"></div>
+        <script type="text/javascript"> (function (g, i, f, t, u, p, s) { g[u] = g[u] || function() { (g[u].q = g[u].q || []).push(arguments) }; p = i.createElement(f); p.async = 1; p.src = t; s = i.getElementsByTagName(f)[0]; s.parentNode.insertBefore(p, s); })(window, document, "script", "https://cdn.yourgift.cards/dist/gift-up.js", "giftup"); </script>
+        <p class="price-note">Checkout not showing? <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="kicker">Good to know</p>
+        <ul class="tick-list" style="margin-top: var(--space-4);">
+          <li>Lessons are one hour, for 1 to 4 players. <a href="./pay.html">See rates</a>.</li>
+          <li>Private lessons are for adults 18+. Youth 10+ join youth-only clinics and the <a href="./academy.html">Youth Academy</a>.</li>
+          <li>To redeem, text (360) 605-0634 or use the <a href="./coaching.html#book">booking form</a> with your gift card code.</li>
+          <li>Lessons take place in the San Juan Islands. Not redeemable for cash except as required by law.</li>
+        </ul>
+      </div>
+    </section>
   </main>
+
+
+  <footer class="footer">
+    <div class="container footer__short">
+      <img class="footer__logo" src="./images/logo/logo-on-dark.svg" width="1058" height="187" alt="Island Pickleball">
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift card</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./pay.html">Pay for a Lesson</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
+    </div>
+  </footer>
+
+  <nav class="action-bar" aria-label="Quick actions">
+    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
+    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Gift a lesson</a>
+  </nav>
+
+  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>
