@@ -11,50 +11,193 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Island Pickleball</title>
-  <meta name="description" content="Site under construction, check back after the holidays.">
+  <title>Private Pickleball Lessons · San Juan Island | Island Pickleball</title>
+  <meta name="description" content="Private and small-group pickleball lessons with PPR Certified Coach David Kane in the San Juan Islands. Gift cards, recommended paddles, and a youth academy.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
-  <style>
-    * { box-sizing: border-box; margin: 0; }
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
-      padding: 2rem 1.5rem;
-      background: #faf8f2;
-      color: #14201c;
-      font-family: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
-      text-align: center;
-    }
-    main { max-width: 44rem; }
-    img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto 3rem; }
-    h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.15; text-wrap: balance; }
-    a {
-      display: inline-block;
-      margin-top: 2.5rem;
-      padding: 1rem 2rem;
-      border-radius: 0.5rem;
-      background: #164b41;
-      color: #f7f5ec;
-      font-size: 1.25rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    a:hover { background: #0e372f; }
-    a:focus-visible { outline: 3px solid #45510a; outline-offset: 3px; }
-  </style>
+  <link rel="stylesheet" href="./base.css?v=20261224a">
+  <link rel="stylesheet" href="./style.css?v=20261224b">
+  <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./images/logo/apple-touch-icon.png">
 </head>
 <body>
-  <!-- Temporary holding page. The full site is on the development branch: see README.md. -->
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">
+        <img class="brand__logo" src="./images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
+          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
+          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="nav__link" href="./pay.html">Pay</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
+      <ul class="mobile-nav__list" role="list">
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
+        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
+        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
+        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
+      </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
+    </div>
+  </header>
+
   <main>
-    <img src="/images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
-    <h1>Site under construction, check back after the holidays</h1>
-    <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3">Buy a gift card</a>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <p class="kicker">Private Pickleball Lessons · <span class="nowrap">San Juan Island</span></p>
+          <h1 class="hero__title">Play better pickleball.</h1>
+          <p class="hero__sub">Private and <span class="nowrap">small-group</span> lessons.</p>
+          <p class="hero__lede">Game-based coaching with PPR Certified Coach David Kane. Build cleaner mechanics, smarter strategy, and real match confidence.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="./coaching.html#book">Book a lesson</a>
+          </div>
+        </div>
+        <figure class="hero__photo">
+          <img src="./images/david-kate.jpg" alt="David Kane with pro player Kate Fahey at a pro event" loading="eager">
+          <figcaption class="hero__badge">David with pro Kate Fahey</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- LESSONS -->
+    <section class="section section--offset">
+      <div class="container">
+        <div class="intro">
+          <p class="kicker">Lessons</p>
+          <h2>Ways to train</h2>
+          <p class="lede">Every 1-hour session turns focused drills into live, scored gameplay so new skills stick when it counts.</p>
+        </div>
+        <!-- Prices also live in app.js (LESSON_RATES): change both together. -->
+        <ul class="grid-2 lesson-cards" role="list">
+          <li class="card">
+            <p class="card__title">1-on-1 Private</p>
+            <p class="card__rate">$80 <small>Adults 18+</small></p>
+            <p>Targeted mechanics and strategy built around your game. Fix specific habits fast and build a repeatable routine.</p>
+          </li>
+          <li class="card">
+            <p class="card__title">2-on-1 Semi-Private</p>
+            <p class="card__rate">$45 <small>per player</small></p>
+            <p>Ideal for couples or tournament partners. Sharpen individual strokes while building court chemistry and positioning.</p>
+          </li>
+          <li class="card">
+            <p class="card__title">3-and-Me <span class="nowrap">(Playing Lesson)</span></p>
+            <p class="card__rate">$35 <small>per player</small></p>
+            <p>Live doubles with your coach on the court. Learn real-time shot selection, court awareness, and point construction under pressure.</p>
+          </li>
+          <li class="card">
+            <p class="card__title">Private Foursome</p>
+            <p class="card__rate">$30 <small>per player</small></p>
+            <p>Bring your regular crew for structured, match-style coaching. Turn your group's weak spots into strengths.</p>
+          </li>
+        </ul>
+        <div class="hero__actions" style="margin-top: var(--space-6);">
+          <a class="btn btn--primary" href="./pay.html">See rates and pay</a>
+          <a class="btn btn--ghost" href="./coaching.html">How lessons work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEEKLY CLINICS: every Tuesday and Thursday, rolling sessions 10am to 2pm -->
+    <section class="section section--tight section--deep">
+      <div class="container">
+        <p class="kicker">Weekly clinics</p>
+        <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Every Tuesday and Thursday</h2>
+        <p class="lede">Pick your start time between 10am and 2pm. Structured, game-style reps to sharpen your skills. 1 hour, $30 per player.</p>
+        <div class="hero__actions" style="margin-top: var(--space-6);">
+          <a class="btn btn--accent" href="./coaching.html?pick=clinic#book">Book a clinic</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIFTS -->
+    <section class="section">
+      <div class="container split">
+        <div>
+          <p class="kicker">Gift card</p>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Gift a lesson</h2>
+          <p class="lede">One gift card, any amount you choose, emailed in minutes. Add a personal note and send it to yourself or straight to them.</p>
+          <div class="hero__actions" style="margin-top: var(--space-6);">
+            <a class="btn btn--accent btn--lg" href="./gifts.html#buy">Buy a gift card</a>
+          </div>
+        </div>
+        <figure class="photo">
+          <img src="./images/gifts/gift-any-amount-new-logo.jpg" alt="Island Pickleball gift card, any amount" loading="lazy" style="aspect-ratio:auto">
+        </figure>
+      </div>
+    </section>
+
+    <!-- COACH -->
+    <section class="section section--deep">
+      <div class="container">
+        <p class="kicker">Your coach</p>
+        <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Coach. Competitor. Islander.</h2>
+        <p class="lede">An amateur competitor with podium finishes across WA, OR, CA and BC. Whether you're picking up a paddle for the first time or preparing for tournaments, every session is built around clear progress.</p>
+        <figure class="photo" style="margin-top: var(--space-6); max-width: 360px;">
+          <img src="./images/david-headshot.jpg" alt="Coach David Kane in a white cap" loading="lazy" style="aspect-ratio: 4/5; object-position: top;">
+        </figure>
+        <p style="margin-top: var(--space-6);"><a href="./about.html" style="color: var(--color-accent); font-weight: 700;">Meet David →</a></p>
+      </div>
+    </section>
+
+    <!-- ACADEMY -->
+    <section class="section section--offset">
+      <div class="container">
+        <p class="kicker">Youth Academy · Dates to be announced</p>
+        <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">The island's first youth pickleball program</h2>
+        <p class="lede">Ages 10+, sixteen players, and a wristband ladder they'll want to climb. Coached by David Kane and Stephanie Levasheff.</p>
+        <p style="margin-top: var(--space-6);"><a href="./academy.html?pick=waitlist#register-form" style="color: var(--color-primary); font-weight: 700;">Get notified when dates drop →</a></p>
+      </div>
+    </section>
   </main>
+
+
+  <footer class="footer">
+    <div class="container footer__short">
+      <img class="footer__logo" src="./images/logo/logo-on-dark.svg" width="1058" height="187" alt="Island Pickleball">
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift card</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./pay.html">Pay for a Lesson</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
+    </div>
+  </footer>
+
+  <nav class="action-bar" aria-label="Quick actions">
+    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
+    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Gift a lesson</a>
+  </nav>
+
+  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>

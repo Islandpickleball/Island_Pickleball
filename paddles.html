@@ -11,50 +11,187 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Island Pickleball</title>
-  <meta name="description" content="Site under construction, check back after the holidays.">
+  <title>Recommended Pickleball Paddles | Island Pickleball</title>
+  <meta name="description" content="Recommended pickleball paddles by level and budget.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
-  <style>
-    * { box-sizing: border-box; margin: 0; }
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
-      padding: 2rem 1.5rem;
-      background: #faf8f2;
-      color: #14201c;
-      font-family: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
-      text-align: center;
-    }
-    main { max-width: 44rem; }
-    img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto 3rem; }
-    h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.15; text-wrap: balance; }
-    a {
-      display: inline-block;
-      margin-top: 2.5rem;
-      padding: 1rem 2rem;
-      border-radius: 0.5rem;
-      background: #164b41;
-      color: #f7f5ec;
-      font-size: 1.25rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    a:hover { background: #0e372f; }
-    a:focus-visible { outline: 3px solid #45510a; outline-offset: 3px; }
-  </style>
+  <link rel="stylesheet" href="./base.css?v=20261224a">
+  <link rel="stylesheet" href="./style.css?v=20261224b">
+  <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./images/logo/apple-touch-icon.png">
 </head>
 <body>
-  <!-- Temporary holding page. The full site is on the development branch: see README.md. -->
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">
+        <img class="brand__logo" src="./images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
+          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
+          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="nav__link" href="./pay.html">Pay</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
+      <ul class="mobile-nav__list" role="list">
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
+        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
+        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
+        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
+      </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html" aria-current="page">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
+    </div>
+  </header>
+
   <main>
-    <img src="/images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
-    <h1>Site under construction, check back after the holidays</h1>
-    <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3">Buy a gift card</a>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Gear</p>
+        <h1 class="page-hero__title">Recommended paddles</h1>
+        <p class="page-hero__lede">Paddles worth a look, grouped by level and budget. Want to feel the difference first? Try one at your next lesson.</p>
+        <div class="eyebrow-list" style="margin-top: var(--space-6);">
+          <a class="chip" href="#code">5% off code</a>
+          <a class="chip" href="#first">Under $100</a>
+          <a class="chip" href="#level-up">$100 to $200</a>
+          <a class="chip" href="#tournament">Tournament</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PICKLEBALL CENTRAL CODE -->
+    <section class="section section--tight" id="code">
+      <div class="container">
+        <div class="card" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap: var(--space-4);">
+          <div>
+            <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Save 5% at Pickleball Central</h2>
+            <p>Use my code at checkout for 5% off any paddle, shoes or gear.</p>
+            <p style="font-size: var(--text-lg); overflow-wrap: anywhere; margin-top: var(--space-2);"><strong>CRIslandPickleball</strong></p>
+          </div>
+          <a class="btn btn--primary" href="https://www.pickleballcentral.com" rel="sponsored noopener" target="_blank">Shop Pickleball Central</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="first">
+      <div class="container stack stack--lg">
+        <div>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">First paddle, under $100</h2>
+          <p class="lede">Forgiving, light, and good enough to learn on for a year.</p>
+        </div>
+        <div class="paddle-grid">
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: beginners and first paddles</p>
+            <h3 class="paddle-card__name">Friday Original</h3>
+            <p class="paddle-card__take">Friday Pickleball&rsquo;s best seller and an easy, affordable first paddle. Grab two so your partner has one too.</p>
+            <p><strong>$69</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.fridaypickle.com/DAVID26839" rel="sponsored noopener" target="_blank">Shop Friday paddles</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section--offset" id="level-up">
+      <div class="container stack stack--lg">
+        <div>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Ready to level up, $100 to $200</h2>
+          <p class="lede">More control at the kitchen and more pop on drives.</p>
+        </div>
+        <div class="paddle-grid">
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: quiet, neighbor-friendly courts</p>
+            <h3 class="paddle-card__name">OWL CXE / PXE, the quiet paddle</h3>
+            <p class="paddle-card__take">The first paddles certified quiet by USA Pickleball. Plenty of control and pop, at a fraction of the noise, so they're welcome on noise-restricted courts. CXE for control, PXE for more power.</p>
+            <p><strong>$129</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.owlpaddle.com/DAVID94229" rel="sponsored noopener" target="_blank">Shop OWL paddles</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="tournament">
+      <div class="container stack stack--lg">
+        <div>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Tournament paddles</h2>
+          <p class="lede">Top-end paddles for tournament play.</p>
+        </div>
+        <div class="paddle-grid">
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: advanced and tournament players</p>
+            <h3 class="paddle-card__name">Friday Aura Pro Tour</h3>
+            <p class="paddle-card__take">Friday&rsquo;s top-of-the-line paddle, with a durable grit face and a choice of a plush or crisp core.</p>
+            <p><strong>$189</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.fridaypickle.com/DAVID26839" rel="sponsored noopener" target="_blank">Shop Friday paddles</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--deep">
+      <div class="container center">
+        <p class="kicker">Not sure?</p>
+        <h2 style="font-size: var(--text-xl);">Hit three paddles back to back</h2>
+        <p class="lede" style="margin-inline: auto; margin-bottom: var(--space-8);">Try my demo bag, free with any lesson.</p>
+        <div class="hero__actions" style="justify-content: center;">
+          <a class="btn btn--accent btn--lg" href="./coaching.html#book">Book a Lesson</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <p class="form__note"><em>Some links on this page earn Island Pickleball a commission at no extra cost to you. I only list paddles I think are worth playing.</em></p>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="container footer__short">
+      <img class="footer__logo" src="./images/logo/logo-on-dark.svg" width="1058" height="187" alt="Island Pickleball">
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift card</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./pay.html">Pay for a Lesson</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member<br>© Island Pickleball, San Juan Islands, Washington</p>
+    </div>
+  </footer>
+
+  <nav class="action-bar" aria-label="Quick actions">
+    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
+    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Gift a lesson</a>
+  </nav>
+
+  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>
