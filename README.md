@@ -14,7 +14,7 @@ Static multi-page site for Island Pickleball. No build step — open any page lo
 | `index.html` | Home — coaching first: lessons, gift certificates, recommended paddles |
 | `coaching.html` | Lessons — sessions and booking |
 | `gifts.html` | Gift certificates (sold through Gift Up) |
-| `paddles.html` | Recommended paddles page with affiliate links |
+| `paddles.html` | Recommended Selkirk paddles and Demo Days |
 | `partners.html` | Media kit page for brand partners |
 | `courts.html` | Court building, by referral (footer only) |
 | `academy.html` | Youth Academy (ages 10+) — pricing, wristband ladder, registration |
@@ -84,11 +84,21 @@ The holiday banner on `index.html` and `coaching.html` is the `<aside class="pro
 
 Anything David still needs to supply is outlined with a dashed orange border (`class="placeholder"`) and marked with an HTML comment starting `PLACEHOLDER:`. Search for `PLACEHOLDER` to find them all:
 
-- `paddles.html` — paddle names, one-line takes, prices and affiliate links
+- `paddles.html` — David's personal Selkirk code or referral link (search for `SELKIRK CODE`)
 - `partners.html` — social follower counts and monthly website visitors
 
 Prices marked `PRICES: proposed` in `coaching.html` and `gifts.html` should be confirmed.
 
+
+## Selkirk
+
+David is a Selkirk Advocate. While that lasts:
+
+- Show only Selkirk paddles, pickleball clothing, hats, bags and shoes. No links or codes for competing brands.
+- Keep the disclosure next to any Selkirk recommendation.
+- Write the name in plain text. Don't use the Selkirk logo unless Selkirk has agreed to it.
+- The `-portrait` photos are crops that leave out other brands' paddles. Use those, not the originals.
+- Prices in `paddles.html` are Selkirk's list prices from December 2026. Recheck them now and then.
 
 ## Payments setup (Venmo + optional Stripe)
 

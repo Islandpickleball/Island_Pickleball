@@ -1608,7 +1608,7 @@ body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   margin-top: var(--space-6);
 }
 .photo-strip .photo { flex: 0 0 min(72%, 300px); scroll-snap-align: start; }
-.photo-strip .photo img { aspect-ratio: 3/4; }
+.photo-strip .photo img { aspect-ratio: 1/1; }
 
 /* Numbered short list */
 .num-list { counter-reset: n; list-style: none; display: grid; gap: var(--space-3); margin-top: var(--space-4); }
