@@ -2,11 +2,6 @@
 
 Static multi-page site for Island Pickleball. No build step — open any page locally to preview.
 
-> **The public site is offline for upgrades (since December 24, 2026).** `main` holds only a holding page.
-> This branch, `claude/project-thread-it1u9f`, holds the full site. Until David asks for the site
-> back, target pull requests here, not at `main`. To relaunch, delete this note and merge this
-> branch into `main`.
-
 ## Site structure
 
 | Page | Purpose |
