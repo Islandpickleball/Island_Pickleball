@@ -11,50 +11,205 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Island Pickleball</title>
-  <meta name="description" content="Site upgrades underway.">
+  <title>Recommended Selkirk Paddles | Island Pickleball</title>
+  <meta name="description" content="Selkirk pickleball paddles recommended by level and budget by PPR Certified Coach and Selkirk Advocate David Kane.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/images/logo/apple-touch-icon.png">
-  <style>
-    * { box-sizing: border-box; margin: 0; }
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
-      padding: 2rem 1.5rem;
-      background: #faf8f2;
-      color: #14201c;
-      font-family: 'Atkinson Hyperlegible Next', Verdana, sans-serif;
-      text-align: center;
-    }
-    main { max-width: 44rem; }
-    img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto 3rem; }
-    h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem); line-height: 1.15; text-wrap: balance; }
-    a {
-      display: inline-block;
-      margin-top: 2.5rem;
-      padding: 1rem 2rem;
-      border-radius: 0.5rem;
-      background: #164b41;
-      color: #f7f5ec;
-      font-size: 1.25rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    a:hover { background: #0e372f; }
-    a:focus-visible { outline: 3px solid #45510a; outline-offset: 3px; }
-  </style>
+  <link rel="stylesheet" href="./base.css?v=20261224a">
+  <link rel="stylesheet" href="./style.css?v=20261229a">
+  <link rel="icon" href="./favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./images/logo/apple-touch-icon.png">
 </head>
 <body>
-  <!-- Temporary holding page. The full site is on the development branch: see README.md. -->
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">
+        <img class="brand__logo" src="./images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="./coaching.html">Lessons</a></li>
+          <li><a class="nav__link" href="./gifts.html">Gift Card</a></li>
+          <li><a class="nav__link" href="./academy.html">Youth Academy</a></li>
+          <li><a class="nav__link" href="./about.html">About David</a></li>
+          <li><a class="nav__link" href="./pay.html">Pay</a></li>
+          <li><a class="btn btn--accent nav__cta" href="./coaching.html#book">Book a lesson</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="burger__label">Menu</span>
+        <span class="burger__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <div class="container mobile-nav" id="mobile-nav" data-open="false">
+      <ul class="mobile-nav__list" role="list">
+        <li><a class="mobile-nav__link" href="./coaching.html">Lessons</a></li>
+        <li><a class="mobile-nav__link" href="./gifts.html">Gift Card</a></li>
+        <li><a class="mobile-nav__link" href="./academy.html">Youth Academy</a></li>
+        <li><a class="mobile-nav__link" href="./about.html">About David</a></li>
+        <li><a class="mobile-nav__link" href="./pay.html">Pay for a Lesson</a></li>
+      </ul>
+      <p class="mobile-nav__more">More from the island</p>
+      <ul class="mobile-nav__chips" role="list">
+        <li><a class="mobile-nav__chip" href="./paddles.html" aria-current="page">Recommended paddles</a></li>
+        <li><a class="mobile-nav__chip" href="./tournaments.html">Tournaments</a></li>
+        <li><a class="mobile-nav__chip" href="./escapes.html">Escapes</a></li>
+        <li><a class="mobile-nav__chip" href="./courts.html">Court building</a></li>
+        <li><a class="mobile-nav__chip" href="./partners.html">Partners</a></li>
+        <li><a class="mobile-nav__chip" href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="mobile-nav__phone"><a href="tel:+13606050634">Call or text (360) 605-0634</a></p>
+    </div>
+  </header>
+
   <main>
-    <img src="/images/logo/logo.svg" width="1058" height="187" alt="Island Pickleball, San Juan Islands">
-    <h1>Site upgrades underway</h1>
-    <a href="https://checkout.yourgift.cards/821340a0-b3c3-4be4-b82e-b322c8f881d3">Buy a gift card</a>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Gear · Selkirk Advocate</p>
+        <h1 class="page-hero__title">Recommended paddles</h1>
+        <p class="page-hero__lede">David is a Selkirk Advocate. These are the Selkirk paddles to look at first, grouped by level and budget.</p>
+        <div class="eyebrow-list" style="margin-top: var(--space-6);">
+          <a class="chip" href="#first">$100 and under</a>
+          <a class="chip" href="#level-up">$100 to $200</a>
+          <a class="chip" href="#tournament">Tournament</a>
+          <a class="chip" href="#demo-days">Demo Days</a>
+        </div>
+        <p class="form__note" style="margin-top: var(--space-6);"><strong>Disclosure:</strong> David is a Selkirk Advocate. Selkirk provides him with product benefits and rewards, including for purchases made with his code or link.</p>
+      </div>
+    </section>
+
+    <!-- SELKIRK CODE: when David has his personal Selkirk code or referral link, add it here
+         and swap it into the "See it at Selkirk" links below. -->
+
+    <section class="section" id="first">
+      <div class="container stack stack--lg">
+        <div>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">First paddle, $100 and under</h2>
+          <p class="lede">Forgiving and good enough to learn on.</p>
+        </div>
+        <div class="grid-2">
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: first-time and casual players</p>
+            <h3 class="paddle-card__name">SLK Valkyrie</h3>
+            <p class="paddle-card__take">A simple, forgiving wide paddle that helps you get the ball back over the net while you learn.</p>
+            <p><strong>$80</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.selkirk.com/products/slk-valkyrie" rel="sponsored noopener" target="_blank" aria-label="See the SLK Valkyrie at Selkirk">See it at Selkirk</a>
+            </div>
+          </article>
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: beginners who are hooked</p>
+            <h3 class="paddle-card__name">SLK Geo</h3>
+            <p class="paddle-card__take">A raw carbon face and a big sweet spot, with a good balance of power and control. Ready for open play and your first tournament.</p>
+            <p><strong>$100</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.selkirk.com/products/slk-geo" rel="sponsored noopener" target="_blank" aria-label="See the SLK Geo at Selkirk">See it at Selkirk</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--offset" id="level-up">
+      <div class="container stack stack--lg">
+        <div>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Ready to level up, $100 to $200</h2>
+          <p class="lede">Pick the one that suits how you like to play.</p>
+        </div>
+        <div class="grid-2">
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: control at the kitchen</p>
+            <h3 class="paddle-card__name">SLK Dauntless</h3>
+            <p class="paddle-card__take">An all-court paddle that leans toward control, with a foam core and a raw carbon face.</p>
+            <p><strong>$120</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.selkirk.com/products/slk-dauntless" rel="sponsored noopener" target="_blank" aria-label="See the SLK Dauntless at Selkirk">See it at Selkirk</a>
+            </div>
+          </article>
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: aggressive players</p>
+            <h3 class="paddle-card__name">SLK ERA Power</h3>
+            <p class="paddle-card__take">The power paddle in the SLK line, for intermediate and advanced players who like to attack.</p>
+            <p><strong>$200</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.selkirk.com/products/slk-era-power" rel="sponsored noopener" target="_blank" aria-label="See the SLK ERA Power at Selkirk">See it at Selkirk</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tournament">
+      <div class="container stack stack--lg">
+        <div>
+          <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-2);">Tournament paddles</h2>
+          <p class="lede">Top-end paddles for intermediate and advanced players.</p>
+        </div>
+        <div class="grid-2">
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: power and control together</p>
+            <h3 class="paddle-card__name">Selkirk OMNI</h3>
+            <p class="paddle-card__take">A foam-core paddle with a long-lasting grit surface, rated high for spin, control and power.</p>
+            <p><strong>$300</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.selkirk.com/products/selkirk-omni-pickleball-paddle" rel="sponsored noopener" target="_blank" aria-label="See the Selkirk OMNI at Selkirk">See it at Selkirk</a>
+            </div>
+          </article>
+          <article class="paddle-card">
+            <p class="paddle-card__best">Best for: maximum power and spin</p>
+            <h3 class="paddle-card__name">Selkirk Boomstik ST</h3>
+            <p class="paddle-card__take">A hard-hitting foam-core paddle with a high-spin surface, in wide and elongated shapes.</p>
+            <p><strong>$350</strong></p>
+            <div class="paddle-card__actions">
+              <a class="btn btn--primary" href="https://www.selkirk.com/products/boomstik-st" rel="sponsored noopener" target="_blank" aria-label="See the Selkirk Boomstik ST at Selkirk">See it at Selkirk</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <p class="form__note">Selkirk&rsquo;s list prices as of December 2026. Check selkirk.com for current prices and stock. Playing a sanctioned event? Check that your exact model is on that event&rsquo;s approved paddle list before you buy.</p>
+      </div>
+    </section>
+
+    <section class="section section--deep" id="demo-days">
+      <div class="container center">
+        <p class="kicker">Selkirk Demo Days</p>
+        <h2 style="font-size: var(--text-xl);">Try before you buy</h2>
+        <p class="lede" style="margin-inline: auto; margin-bottom: var(--space-8);">Play with a range of Selkirk paddles and get help choosing one. Dates to be announced.</p>
+        <div class="hero__actions" style="justify-content: center;">
+          <a class="btn btn--accent btn--lg" href="./contact.html">Ask about Demo Days</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="container footer__short">
+      <img class="footer__logo" src="./images/logo/logo-on-dark.svg" width="1058" height="187" alt="Island Pickleball">
+      <p class="footer__motto">Play hard. Be kind.</p>
+      <p class="footer__contact"><a href="tel:+13606050634">Call or text (360) 605-0634</a><br><a href="mailto:info@islandpickleball.org">info@islandpickleball.org</a></p>
+      <ul class="footer__inline" role="list">
+        <li><a href="./coaching.html">Lessons</a></li>
+        <li><a href="./gifts.html">Gift card</a></li>
+        <li><a href="./academy.html">Youth Academy</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./pay.html">Pay for a Lesson</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <p class="footer__bottom">PPR Certified Coach · National Sports ID Verified · USA Pickleball member · Selkirk Advocate<br>© Island Pickleball, San Juan Islands, Washington</p>
+    </div>
+  </footer>
+
+  <nav class="action-bar" aria-label="Quick actions">
+    <a class="action-bar__btn" href="./coaching.html#book">Book a lesson</a>
+    <a class="action-bar__btn action-bar__btn--gift" href="./gifts.html#buy">Gift a lesson</a>
+  </nav>
+
+  <script src="./app.js?v=20261223c"></script>
 </body>
 </html>
